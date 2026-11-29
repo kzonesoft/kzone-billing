@@ -109,23 +109,29 @@ Nếu bạn đã có sẵn danh sách hội viên kèm số dư, có thể nhậ
 
 **Lưu ý trước khi nhập**
 
-- Chỉ nhập **tên đăng nhập và số dư**. Họ tên, số điện thoại và các thông tin khác có thể bổ sung sau trên quầy.
-- **Mọi hội viên được nhập đều có mật khẩu là `1`**. Hãy nhắc khách đổi mật khẩu ở lần đăng nhập đầu tiên.
+- Bắt buộc có **tên đăng nhập và số dư**; **CCCD và số điện thoại** đưa vào nếu có, các thông tin khác bổ sung sau trên quầy.
+- **Mọi hội viên được nhập dùng chung một mật khẩu mặc định là `1`** (đổi được khi nhập — xem Bước 3). Hãy nhắc khách đổi mật khẩu ở lần đăng nhập đầu tiên.
 - Số dư nhập vào là tiền khách đã trả từ trước, nên **không tính vào doanh thu** của Kzone Billing.
 
 **Bước 1: Chuẩn bị tệp danh sách hội viên**
 
-Tạo một tệp văn bản, mỗi dòng một hội viên theo dạng `tên đăng nhập - số dư`. Số dư là số đồng, chỉ gồm chữ số, không có dấu chấm, dấu phẩy:
+Tạo một tệp văn bản dạng **TSV**: dòng đầu là **dòng tiêu đề** đặt tên cột, mỗi dòng sau là một hội viên, các cột **ngăn nhau bằng phím Tab**. Hai cột bắt buộc là `username` và `balance`; hai cột tùy chọn là `cccd` (CCCD) và `phone` (số điện thoại):
 
 ```text
-NGUYENVANAN - 150000
-tranthibinh - 0
-GAMER_PRO - 2500000
+username	balance	cccd	phone
+NGUYENVANAN	150000	079200012345	0912345678
+tranthibinh	0		
+GAMER-PRO	2500000		0987654321
 ```
 
-- Lưu tệp ở dạng **UTF-8**. Với Notepad: chọn *File › Save As*, ở ô *Encoding* chọn *UTF-8*. Lưu dạng khác thì tên có dấu sẽ bị lỗi, và lệnh nhập sẽ từ chối tệp.
-- Tên đăng nhập được tự đổi sang chữ in hoa, như khi tạo hội viên trên quầy.
-- Có thể soạn danh sách bằng Excel: một cột tên, một cột số dư, ghép lại bằng công thức `=A1&" - "&B1`, rồi chép sang Notepad để lưu.
+> Khoảng cách giữa các cột trong ví dụ trên là **một phím Tab**, không phải dấu cách.
+
+- Chỉ hai cột bắt buộc cũng được: tệp chỉ gồm `username` và `balance` vẫn nhập bình thường.
+- Cột được tìm **theo tên ở dòng tiêu đề** nên thứ tự cột tùy ý; cột lạ bị bỏ qua. Hội viên không có CCCD/SĐT thì để ô trống nhưng **vẫn phải đủ số cột như dòng tiêu đề**.
+- Số dư là số đồng, **chỉ gồm chữ số**, không dấu chấm, dấu phẩy.
+- Tên đăng nhập chỉ gồm **chữ cái a–z, chữ số 0–9 và dấu `-`** (tự đổi sang chữ in hoa như khi tạo trên quầy). Tên có khoảng trắng, dấu tiếng Việt hay ký tự khác sẽ bị bỏ qua và báo lại cuối lệnh.
+- Lưu tệp ở dạng **UTF-8**. Với Notepad: *File › Save As*, ô *Encoding* chọn *UTF-8*.
+- Dễ nhất là soạn bằng **Excel**: ô đầu mỗi cột ghi `username`, `balance`, `cccd`, `phone`, điền dữ liệu bên dưới, rồi *File › Save As* chọn kiểu **Text (Tab delimited) (\*.txt)** — Excel tự ngăn cột bằng Tab.
 
 **Bước 2: Sao lưu dữ liệu**
 
@@ -138,15 +144,20 @@ Trên máy quầy, mở **Command Prompt bằng quyền Administrator** (*Run as
 ```bat
 sc stop KzoneBillingService
 cd /d "C:\Program Files\Kzone Billing Server"
-KzoneBillingService.exe db import-members "D:\hoi-vien.txt"
+KzoneBillingService.exe db import-members --file "D:\hoi-vien.txt"
 sc start KzoneBillingService
 ```
 
-Thay `D:\hoi-vien.txt` bằng đường dẫn tệp của bạn. Muốn đưa hội viên vào một nhóm hội viên khác nhóm mặc định "Hội viên", ghi thêm tên nhóm ở cuối lệnh, ví dụ: `KzoneBillingService.exe db import-members "D:\hoi-vien.txt" "Hội viên VIP"`.
+Thay `D:\hoi-vien.txt` bằng đường dẫn tệp của bạn. Có thể thêm cờ:
+
+- `--group "Hội viên VIP"` — đưa hội viên vào một nhóm khác nhóm mặc định "Hội viên";
+- `--password "matkhau"` — đặt mật khẩu mặc định khác `1` cho các hội viên được nhập.
+
+Ví dụ: `KzoneBillingService.exe db import-members --file "D:\hoi-vien.txt" --group "Hội viên VIP" --password "kzone2026"`.
 
 **Kết quả**
 
-- Lệnh kiểm tra toàn bộ tệp trước khi ghi. Có dòng sai thì lệnh báo số dòng và lý do, **không nhập hội viên nào**; sửa tệp rồi chạy lại.
+- Lệnh kiểm tra toàn bộ tệp trước khi ghi. Có dòng sai (thiếu hoặc thừa cột, số dư không hợp lệ, tên đăng nhập sai quy tắc…) thì lệnh báo số dòng và lý do, **không nhập hội viên nào**; sửa tệp rồi chạy lại.
 - Tên đã có trong Kzone Billing, hoặc lặp lại trong tệp, sẽ được bỏ qua: không ghi đè, không cộng dồn tiền. Vì vậy chạy lại cùng một tệp không làm tiền bị nhân đôi.
 - Xong lệnh, màn hình hiện số hội viên đã nhập, tổng số dư và các tên bị bỏ qua. Việc nhập cũng được ghi vào *Nhật ký máy chủ*.
 
