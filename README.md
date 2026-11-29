@@ -32,6 +32,8 @@
 
 Kzone Billing giúp chủ phòng máy điều hành cả quán từ một máy quầy: mở máy cho khách, tính tiền giờ chơi, quản lý hội viên và tiền trong tài khoản, bán đồ ăn uống, theo dõi kho, bán thẻ nạp và Thẻ Combo, khống chế ứng dụng và website, điều khiển máy trạm từ xa, xem báo cáo doanh thu.
 
+Máy quầy còn chiếu được **sơ đồ phòng máy** lên tivi hoặc màn hình thứ hai: khách vừa bước vào đã thấy máy nào đang trống, máy nào sắp trống và nằm ở khu nào, lễ tân đỡ phải trả lời từng người.
+
 Cách làm việc quen thuộc với người đã từng quản lý phòng máy, nên nhân viên làm được ngay. Giao diện hiện đại, gọn gàng, ưu tiên các thao tác làm hằng ngày ở quầy.
 
 <p align="center">
@@ -63,6 +65,12 @@ Cách làm việc quen thuộc với người đã từng quản lý phòng máy
 - Nhắn tin với khách, chụp màn hình, xem và điều khiển máy trạm từ xa, gửi tệp.
 - Nâng cấp phần mềm máy trạm ngay từ quầy, không phải đi từng máy.
 
+**Sơ đồ phòng máy trên tivi**
+- Cửa sổ sơ đồ dựng khối 2.5D như nhìn từ cửa vào, chiếu lên tivi hoặc màn hình thứ hai cắm vào máy quầy.
+- Máy hiện theo ba trạng thái dễ nhìn từ xa: **Trống**, **Đang dùng**, **Sắp trống** (còn dưới 5 phút, kèm số phút còn lại); đầu cửa sổ đếm số máy từng loại.
+- Vẽ đúng phòng thật: nhiều tầng, khu, dãy bàn, quầy, lối vào, cầu thang, WC, màn chiếu. Người Quản Lý tự xếp bằng kéo thả, đổi cỡ, hoàn tác trên trang Sửa sơ đồ.
+- Chỉ để khách xem: không hiện tên khách hay số tiền. Tự chuyển tầng, toàn màn hình, tự mở khi khởi động quầy và nhớ màn hình đã đặt; khi quầy khóa, sơ đồ tạm dừng cập nhật.
+
 **Khống chế**
 - Chặn ứng dụng, chặn website; giới hạn giờ chơi theo khung giờ và độ tuổi; chặn các chức năng hệ thống của Windows trên máy trạm.
 
@@ -81,13 +89,14 @@ Cách làm việc quen thuộc với người đã từng quản lý phòng máy
 |---|---|
 | <img src="images/hoi-vien.png" alt="Quản lý hội viên"><br><sub>Quản lý hội viên</sub> | <img src="images/ban-hang.png" alt="Gọi món cho máy trạm"><br><sub>Gọi món cho máy trạm</sub> |
 | <img src="images/bao-cao.png" alt="Báo cáo doanh thu"><br><sub>Báo cáo doanh thu</sub> | <img src="images/gia.png" alt="Giá theo nhóm máy và khung giờ"><br><sub>Giá theo nhóm máy và khung giờ</sub> |
+| <img src="images/so-do-phong-may.png" alt="Sơ đồ phòng máy chiếu lên tivi"><br><sub>Sơ đồ phòng máy chiếu lên tivi</sub> | <img src="images/sua-so-do.png" alt="Sửa sơ đồ phòng máy bằng kéo thả"><br><sub>Sửa sơ đồ phòng máy bằng kéo thả</sub> |
 
 ## Yêu cầu hệ thống
 
 | | Máy chủ (máy quầy) | Máy trạm |
 |---|---|---|
 | Hệ điều hành | Windows 10 hoặc 11, 64-bit | Windows 10 hoặc 11, 64-bit |
-| Màn hình | Tối thiểu 1600 × 900 | — |
+| Màn hình | Tối thiểu 1600 × 900; muốn chiếu sơ đồ phòng máy thì cắm thêm tivi hoặc màn hình thứ hai | — |
 | Mạng | Cùng mạng LAN với máy trạm, nên đặt IP tĩnh | Cùng mạng LAN với máy chủ |
 | Thành phần cần có | Microsoft Edge WebView2 Runtime (bộ cài tự cài nếu máy chưa có) | Microsoft Edge WebView2 Runtime (bộ cài tự cài nếu máy chưa có) |
 
@@ -178,7 +187,7 @@ Có. Bạn được dùng miễn phí cho việc kinh doanh, không giới hạn
 
 Không cần Internet. Phần mềm chạy hoàn toàn trong mạng nội bộ của quán. Kzone không có máy chủ trung tâm và không nhận bất kỳ dữ liệu nào của bạn.
 
-Nếu máy quầy có Internet, phần mềm chỉ dùng cho hai việc phụ và không gửi dữ liệu của quán đi đâu: lấy giờ chuẩn từ máy chủ thời gian công cộng để đồng hồ máy quầy luôn đúng, và tải danh sách website cần chặn nếu bạn tự đặt địa chỉ nguồn. Không có Internet thì phần mềm bỏ qua hai việc này.
+Nếu máy quầy có Internet, phần mềm chỉ dùng nó cho một việc phụ và không gửi dữ liệu của quán đi đâu: lấy giờ chuẩn từ máy chủ thời gian công cộng để đồng hồ máy quầy luôn đúng. Không có Internet thì phần mềm bỏ qua việc này.
 </details>
 
 <details>
