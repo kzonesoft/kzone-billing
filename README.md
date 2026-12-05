@@ -95,8 +95,9 @@ Cách làm việc quen thuộc với người đã từng quản lý phòng máy
 
 | | Máy chủ (máy quầy) | Máy trạm |
 |---|---|---|
-| Hệ điều hành | Windows 10 hoặc 11, 64-bit | Windows 10 hoặc 11, 64-bit |
-| Màn hình | Tối thiểu 1600 × 900; muốn chiếu sơ đồ phòng máy thì cắm thêm tivi hoặc màn hình thứ hai | — |
+| Hệ điều hành | Windows 10 hoặc 11, 64-bit | Windows 10 hoặc 11 bản Pro, LTSC hoặc Enterprise, 64-bit |
+| Cấu hình | Tối thiểu 4 nhân, 8 GB RAM, ổ SSD | Máy có ổ cứng hoặc khởi động qua mạng (bootrom) đều được |
+| Màn hình | Từ 1600 × 900 trở lên; muốn chiếu sơ đồ phòng máy thì cắm thêm tivi hoặc màn hình thứ hai | Nên từ 1920 × 1080 |
 | Mạng | Cùng mạng LAN với máy trạm, nên đặt IP tĩnh | Cùng mạng LAN với máy chủ |
 | Thành phần cần có | Microsoft Edge WebView2 Runtime (bộ cài tự cài nếu máy chưa có) | Microsoft Edge WebView2 Runtime (bộ cài tự cài nếu máy chưa có) |
 
@@ -108,6 +109,8 @@ Cách làm việc quen thuộc với người đã từng quản lý phòng máy
 2. **Máy quầy**: chạy bộ cài máy chủ. Lần đầu mở, quầy yêu cầu tạo tài khoản **Người Quản Lý**. Hãy ghi lại mật khẩu này.
 3. **Máy trạm**: chạy bộ cài máy trạm và nhập địa chỉ IP của máy quầy. Nếu quán dùng bootrom, cài vào image gốc rồi lưu image lại.
 4. Máy trạm hiện màn hình khóa và xuất hiện trong danh sách máy ở quầy. Thiết lập nhóm máy, bảng giá, nhân viên là có thể bắt đầu kinh doanh.
+
+Các bước chi tiết (đặt IP tĩnh cho máy quầy, tường lửa, cài cho máy bootrom, nâng cấp, gỡ bỏ) có ở chương [Cài đặt](huong-dan/02-cai-dat.md) của hướng dẫn sử dụng; việc cần làm trước ngày mở cửa có ở chương [Thiết lập ban đầu](huong-dan/04-thiet-lap-ban-dau-lam-mot-lan.md).
 
 > [!IMPORTANT]
 > Chỉ tải Kzone Billing từ trang [Releases](../../releases) chính thức này. Kzone Billing **miễn phí**: nếu có ai bán phần mềm này cho bạn, đó là lừa đảo. Bản tải từ nơi khác có thể đã bị cài mã độc.
@@ -172,7 +175,24 @@ Ví dụ: `KzoneBillingService.exe db import-members --file "D:\hoi-vien.txt" --
 
 ## Hướng dẫn sử dụng
 
-Tài liệu hướng dẫn đầy đủ cho chủ phòng máy (PDF) được đính kèm ở mỗi bản phát hành trên trang [Releases](../../releases/latest). Tài liệu gồm: cài đặt, thiết lập giá, vận hành quầy, hội viên, dịch vụ, kho, thẻ, khống chế, báo cáo và sao lưu.
+Hướng dẫn đầy đủ cho chủ phòng máy và Người Quản Lý, có ảnh chụp từng màn hình. Đọc ngay trên GitHub: **[Mục lục hướng dẫn sử dụng](huong-dan/README.md)**. Bản PDF để in hoặc đọc ngoại tuyến: **[⬇ Tải hướng dẫn (PDF)](../../releases/latest/download/Kzone-Billing-Huong-dan-su-dung.pdf)**.
+
+| Chương | Nội dung |
+|---|---|
+| [1. Giới thiệu](huong-dan/01-gioi-thieu.md) | Các thành phần, ai dùng, các khái niệm cần biết, một ngày ở quán |
+| [2. Cài đặt](huong-dan/02-cai-dat.md) | Chuẩn bị, cài máy chủ, cài máy trạm, nâng cấp, gỡ bỏ |
+| [3. Làm quen với màn hình quầy](huong-dan/03-lam-quen-voi-man-hinh-quay.md) | Tạo Người Quản Lý, đăng nhập, bố cục, phím tắt |
+| [4. Thiết lập ban đầu](huong-dan/04-thiet-lap-ban-dau-lam-mot-lan.md) | Nhóm máy, bảng giá, khuyến mãi, làm tròn, chuyển khoản, nhân viên, mặt hàng, lịch sao lưu |
+| [5. Vận hành máy trạm hằng ngày](huong-dan/05-van-hanh-may-tram-hang-ngay.md) | Khách vãng lai trả sau, trả trước, hội viên, ghi giờ, đổi máy, tính tiền, sơ đồ phòng máy |
+| [6. Hội viên](huong-dan/06-hoi-vien.md) | Tạo, nạp, tặng, chuyển tiền, mượn và trả nợ, tạo hội viên tự động |
+| [7. Bán hàng, dịch vụ và kho](huong-dan/07-ban-hang-dich-vu-va-kho.md) | Gọi món, phục vụ, thanh toán, nhập kho, điều chỉnh, chốt kho |
+| [8. Thẻ nạp tiền và Thẻ Combo](huong-dan/08-the-nap-tien-va-the-combo.md) | Tạo, in, bán thẻ nạp; tạo và bán Thẻ Combo |
+| [9. Điều khiển máy trạm](huong-dan/09-dieu-khien-may-tram.md) | Bật, tắt, khởi động lại, nhắn tin, xem và điều khiển từ xa, nâng cấp máy trạm |
+| [10. Khống chế](huong-dan/10-khong-che-ung-dung-website-thoi-gian.md) | Chặn ứng dụng, website, giới hạn giờ theo tuổi, chức năng hệ thống |
+| [11. Tra cứu: nhật ký và báo cáo](huong-dan/11-tra-cuu-nhat-ky-va-bao-cao.md) | Nhật ký giao dịch, doanh thu, công nợ, kho, đối soát cuối ca |
+| [12. Cài đặt, dữ liệu và an toàn](huong-dan/12-cai-dat-du-lieu-va-an-toan.md) | Hiển thị quầy, sao lưu, lịch lưu dự phòng, khôi phục, làm gọn dữ liệu, mật khẩu Người Quản Lý |
+| [13. Máy trạm nhìn từ phía khách](huong-dan/13-may-tram-nhin-tu-phia-khach.md) | Màn hình khóa, bảng điều khiển, gọi món, nạp tiền tại máy |
+| [14. Câu hỏi thường gặp, xử lý sự cố](huong-dan/14-cau-hoi-thuong-gap-xu-ly-su-co.md) | Máy trạm không kết nối, mất điện, giờ máy chủ, mật khẩu, cài lại và chuyển máy chủ |
 
 ## Câu hỏi thường gặp
 
@@ -205,7 +225,7 @@ Kiểm tra máy trạm và máy quầy có cùng mạng LAN không, địa chỉ
 <details>
 <summary><b>Quên mật khẩu Người Quản Lý?</b></summary>
 
-Tải công cụ đặt lại mật khẩu ở trang Releases và chạy trên máy quầy. Cách làm chi tiết có trong tài liệu hướng dẫn sử dụng.
+Dùng công cụ đặt lại mật khẩu trên máy quầy, xem cách làm ở mục [3.2 Đăng nhập, đổi người trực](huong-dan/03-lam-quen-voi-man-hinh-quay.md#32-đăng-nhập-đổi-người-trực) của hướng dẫn sử dụng.
 </details>
 
 <details>
@@ -216,7 +236,7 @@ Kzone Billing có các chức năng như khóa máy, chặn ứng dụng, điề
 
 ## Hỗ trợ
 
-Kzone Billing được phát hành miễn phí, không nhằm mục đích thương mại, nên **không có dịch vụ hỗ trợ kỹ thuật**: không cam kết trả lời câu hỏi, sửa lỗi hay hỗ trợ cài đặt, vận hành. Hãy đọc tài liệu hướng dẫn sử dụng và phần Câu hỏi thường gặp ở trên.
+Kzone Billing được phát hành miễn phí, không nhằm mục đích thương mại, nên **không có dịch vụ hỗ trợ kỹ thuật**: không cam kết trả lời câu hỏi, sửa lỗi hay hỗ trợ cài đặt, vận hành. Hãy đọc [hướng dẫn sử dụng](huong-dan/README.md), chương [Câu hỏi thường gặp, xử lý sự cố](huong-dan/14-cau-hoi-thuong-gap-xu-ly-su-co.md) và phần Câu hỏi thường gặp ở trên.
 
 Nếu gặp lỗi, bạn có thể báo ở [Issues](../../issues); báo lỗi được ghi nhận nhưng không cam kết phản hồi. **Không đăng** mật khẩu, ảnh có thông tin hội viên hay dữ liệu kinh doanh của quán.
 
