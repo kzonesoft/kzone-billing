@@ -2,7 +2,7 @@
   <img src="images/banner-v2.png" alt="Kzone Billing — phần mềm quản lý phòng máy miễn phí" width="100%">
 </p>
 
-<h1 align="center">Kzone Billing</h1>
+<h1 align="center">K Z O N E  B I L L I N G</h1>
 
 <p align="center">
   <b>Phần mềm quản lý phòng máy miễn phí</b>: tính tiền, hội viên, dịch vụ, kho, thẻ, khống chế máy trạm, báo cáo.
