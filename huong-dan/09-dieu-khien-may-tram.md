@@ -16,8 +16,8 @@ Máy đang mất liên lạc thì menu không có Khởi động lại, Tắt m�
 ### Mở máy trạm từ xa (Wake-on-LAN)
 
 1. Bấm **Mở máy trạm** trên thanh lệnh tab Máy trạm (hoặc chuột phải vùng trống của lưới › Mở máy trạm).
-2. Hộp **Các máy chưa khởi động** liệt kê các máy quầy đã biết mà đang không kết nối (Tên máy, MAC). Chọn máy, hoặc bấm **Chọn tất cả**.
-3. Bấm **Khởi động**. Máy bật lên và hiện trên lưới sau khi Windows khởi động xong.
+2. Hộp **Mở máy trạm** hiện các máy đang tắt, xếp theo nhóm máy. Bấm vào ô để chọn máy, chọn cả nhóm, hoặc **Chọn tất cả**; gõ tên vào ô tìm khi quán nhiều máy.
+3. Bấm **Khởi động**. Ô của máy hiện **Đang khởi động** rồi biến mất khi máy đã lên; quá 3 phút máy chưa lên thì ô hiện **Chưa thấy máy lên**.
 
 <p align="center"><img src="anh/h9-01.png" alt="Mở máy trạm từ xa"><br><sub>Hình 9.1 Mở máy trạm từ xa</sub></p>
 
@@ -52,7 +52,7 @@ Chỉ với máy trống: chuột phải › **Tạm nghỉ** › **Các máy AV
 
 ### Khóa máy trạm
 
-Chọn một hay nhiều máy › **Khóa máy trạm**, bấm **Khóa máy** ở câu hỏi. Màn hình máy trạm khóa lại, máy về Sẵn sàng.
+Chọn một hay nhiều máy › **Khóa máy trạm**, bấm **Khóa máy** ở câu hỏi. Màn hình máy trạm khóa lại, máy về Sẵn sàng. Máy đang tắt hay mất liên lạc vẫn khóa được: phiên kết thúc ngay, máy bật lại thì ở màn hình khóa. Chọn một máy trả trước như vậy mà còn giờ thì câu hỏi ghi rõ số giờ sẽ mất, chọn nhiều máy thì ghi số máy còn giờ; cúp điện mà khách còn chơi thì đừng khóa, máy lên lại tự chơi tiếp.
 
 <table>
 <tr><th>Máy</th><th>Khóa máy trạm làm gì</th></tr>
@@ -102,6 +102,10 @@ Chọn nhiều máy (<kbd>Ctrl</kbd> + bấm) › **Giao tiếp**. Hộp chỉ c
 
 Khi khách gửi tin từ máy trạm, quầy phát âm báo và hiện thông báo kèm nội dung. Dòng của máy trên lưới hiện dấu số tin chưa đọc, danh sách phụ **Tin nhắn** cũng có dòng của máy đó. Bấm vào dấu, vào dòng hay vào thông báo đều mở hộp Giao tiếp; mở hộp là tin được tính là đã đọc.
 
+### Xem lại mọi cuộc trò chuyện
+
+Đọc xong thì máy rời danh sách phụ **Tin nhắn**. Muốn đọc lại hay trả lời tiếp, bấm **Xem tất cả** ở đầu danh sách phụ: hộp **Tin nhắn** liệt kê bên trái các máy đang có tin (tin cuối, giờ, số tin chưa đọc, mới nhất ở trên, tìm được theo tên máy), bên phải là cuộc trò chuyện của máy đang chọn, gõ trả lời ngay trong hộp. Chọn máy nào thì tin của máy đó được tính là đã đọc. Khi hộp đang mở, bấm thông báo tin đến thì hộp chuyển sang máy đó.
+
 Lịch sử tin gắn với phiên của khách. Mặc định tin bị xóa khi phiên kết thúc, để khách sau không đọc được tin của khách trước; Người Quản Lý chọn Xóa hoặc Lưu ở Cài đặt › Máy trạm › Các tiện ích điều khiển máy trạm (mục [9.8](#98-mật-khẩu-admin-máy-trạm-tiện-ích-quảng-cáo-hình-nền-khóa)).
 
 ## 9.4 Ứng dụng đang chạy, âm lượng, ghi chú
@@ -111,6 +115,7 @@ Lịch sử tin gắn với phiên của khách. Mặc định tin bị xóa khi
 Chọn một máy đang kết nối › **Điều khiển máy trạm** › **Xem các ứng dụng từ xa**. Hộp **Các ứng dụng trên máy …** liệt kê ứng dụng khách đang chạy (Ứng dụng, PID, Bộ nhớ (MB), Đường dẫn); không có phần mềm Kzone và tiến trình lõi Windows.
 
 - Chọn một hay nhiều dòng (<kbd>Ctrl</kbd>, <kbd>Shift</kbd>), bấm **Đóng ứng dụng này** và xác nhận.
+- **Cấm ứng dụng này** (cần quyền Thêm ứng dụng của Quản lý ứng dụng): đóng ứng dụng đã chọn và cấm chạy trên **tất cả** máy trạm. Tên ứng dụng tự vào danh sách Ứng dụng khống chế ([chương 10](10-khong-che-ung-dung-website-thoi-gian.md)); muốn bỏ cấm thì xóa nó ở đó. Ứng dụng của Windows (explorer.exe…) không cấm được từ hộp này. Ứng dụng đang chỉ bị cấm ở máy trống (ô "Chỉ áp dụng đối với máy trạm AVAILABLE") thì phần mềm báo; muốn cấm cả lúc khách chơi thì bỏ chọn ô đó ở Quản lý ứng dụng.
 - **Đóng tất cả ứng dụng**: đóng mọi ứng dụng của khách trên máy đó.
 - **Làm mới**: đọc lại danh sách.
 - Ứng dụng nằm trong danh sách Ứng dụng cho phép ([chương 10](10-khong-che-ung-dung-website-thoi-gian.md)) hiện trong bảng nhưng không đóng được; quầy báo "Không đóng được một số ứng dụng đã chọn."
@@ -131,18 +136,18 @@ Chọn một hay nhiều máy › **Ghi chú**. Nhập ghi chú (tối đa 255 k
 
 ### Lấy màn hình máy trạm
 
-Chọn một máy đang kết nối › Điều khiển máy trạm › **Lấy màn hình máy trạm**. Cửa sổ ảnh hiện màn hình chính của máy đúng độ phân giải, tiêu đề ghi tên máy và cỡ ảnh. Nút **Lưu ảnh** lưu ra tệp PNG; nút **Vừa cửa sổ** / **Đúng 1:1** đổi cách xem.
+Chọn một máy đang kết nối › Điều khiển máy trạm › **Lấy màn hình máy trạm**. Cửa sổ ảnh mở trên màn hình đang có con trỏ chuột, hiện màn hình chính của máy đúng độ phân giải; tiêu đề ghi tên máy và cỡ ảnh. Nút **Lưu ảnh** lưu ra tệp PNG; nút **Vừa cửa sổ** / **Đúng 1:1** đổi cách xem.
 
 ### Xem và điều khiển từ xa
 
-Chọn một máy đang kết nối › Điều khiển máy trạm › **Điều khiển từ xa**. Cửa sổ xem mở ở chế độ **chỉ xem**; tiêu đề ghi "MAY05 — Chỉ xem" hoặc "MAY05 — Đang điều khiển".
+Chọn một máy đang kết nối › Điều khiển máy trạm › **Điều khiển từ xa**. Cửa sổ xem mở ở chế độ **chỉ xem**; tiêu đề ghi "MAY05 — Chỉ xem" hoặc "MAY05 — Đang điều khiển". Cửa sổ mở trên màn hình đang có con trỏ chuột (quầy có nhiều màn hình thì đưa chuột sang màn muốn xem trước khi mở). Màn hình quầy đủ chỗ thì hình hiện đúng từng điểm ảnh của máy trạm; không đủ thì cửa sổ chiếm phần lớn màn hình, đúng tỉ lệ màn hình máy trạm.
 
 <p align="center"><img src="anh/h9-03.png" alt="Cửa sổ xem và điều khiển từ xa"><br><sub>Hình 9.3 Cửa sổ xem và điều khiển từ xa</sub></p>
 
 <table>
 <tr><th>Nút trên thanh</th><th>Phím</th><th>Việc</th></tr>
 <tr><td>Điều khiển</td><td><kbd>F9</kbd></td><td>Bật, tắt điều khiển. Khi tắt, chuột và phím không gửi tới máy trạm.</td></tr>
-<tr><td>Vừa cửa sổ / Đúng 1:1 / Theo độ phân giải</td><td><kbd>F10</kbd></td><td>Chuyển vòng cách hiển thị: co vừa cửa sổ; đúng từng điểm ảnh (cuộn khi lớn hơn cửa sổ); đúng từng điểm ảnh và cửa sổ đổi cỡ theo màn hình máy trạm.</td></tr>
+<tr><td>Vừa cửa sổ / Đúng 1:1 / Theo độ phân giải</td><td><kbd>F10</kbd></td><td>Chuyển vòng cách hiển thị: <b>Vừa cửa sổ</b> thu nhỏ hình cho vừa (cửa sổ lớn hơn hình thì giữ đúng từng điểm ảnh, không phóng to làm nhòe); <b>Đúng 1:1</b> đúng từng điểm ảnh, cuộn khi hình lớn hơn cửa sổ; <b>Theo độ phân giải</b> đúng từng điểm ảnh và cửa sổ đổi cỡ theo màn hình máy trạm.</td></tr>
 <tr><td>Chụp</td><td></td><td>Chụp màn hình máy trạm đúng độ phân giải ra cửa sổ ảnh để lưu (như Lấy màn hình máy trạm).</td></tr>
 <tr><td>Ctrl+Alt+Del</td><td></td><td>Gửi tổ hợp Ctrl+Alt+Del tới máy trạm (chỉ khi đang điều khiển).</td></tr>
 <tr><td>Gửi tệp / Hủy gửi</td><td></td><td>Gửi một tệp từ quầy xuống máy trạm (chỉ Người Quản Lý), xem dưới.</td></tr>
@@ -154,11 +159,20 @@ Chọn một máy đang kết nối › Điều khiển máy trạm › **Điề
 - Khi máy trạm đang ở màn hình bảo mật của Windows (hộp UAC, màn hình Ctrl+Alt+Del, đăng nhập Windows) thì chỉ nên dùng chuột, vì phím gửi từ cửa sổ xem sẽ làm màn hình đó đóng lại.
 - Mất kết nối giữa chừng thì cửa sổ giữ hình cuối và báo "Không kết nối được máy trạm."
 
+### Chép, dán giữa quầy và máy trạm
+
+Khi đang điều khiển, chữ chép ở bên này dán được ở bên kia, cả hai chiều. Chép chữ ở quầy (<kbd>Ctrl</kbd> <kbd>C</kbd>) rồi trong cửa sổ xem bấm <kbd>Ctrl</kbd> <kbd>V</kbd> hay chuột phải › Dán là chữ đó dán vào máy trạm; chép chữ ở máy trạm thì dán được ngay ở quầy.
+
+- Chỉ chuyển chữ thuần. Ảnh, tệp, chữ có định dạng (đậm, màu, bảng) và chữ quá dài (trên 256.000 ký tự) không chuyển; muốn đưa tệp xuống máy trạm thì dùng Gửi tệp.
+- Lúc chỉ xem thì không chuyển chiều nào.
+- Khi bật điều khiển, chữ đang có trong clipboard của quầy thay chữ ở máy trạm; chữ khách đã chép từ trước không lên quầy.
+- Tắt điều khiển hay đóng cửa sổ xem thì chữ quầy đã chuyển xuống được xóa khỏi máy trạm (nếu khách chưa chép đè lên), nên khách không dán ra được chữ của quầy, chẳng hạn mật khẩu.
+
 ### Gửi tệp xuống máy trạm
 
 1. Trong cửa sổ xem, bấm **Gửi tệp**, chọn tệp trên máy quầy (tối đa 4 GB).
 2. Thanh công cụ hiện tiến độ ("Đang tính mã băm…", rồi "Đang gửi … %"); bấm **Hủy gửi** nếu muốn dừng. Đóng cửa sổ xem cũng hủy gửi.
-3. Tệp tới thư mục **C:\Users\Public\Documents\Kzone\Tệp từ quầy** trên máy trạm. Máy đã có tệp cùng tên thì quầy hỏi có ghi đè không.
+3. Tệp tới thư mục **Downloads** của Windows trên máy trạm (của người đang đăng nhập Windows). Máy đã có tệp cùng tên thì quầy hỏi có ghi đè không.
 4. Xong, quầy báo "Đã gửi tệp '…' tới máy trạm."
 
 Máy trạm phải có người đang đăng nhập Windows mới nhận được tệp; mỗi lúc một máy chỉ nhận một tệp. Nếu tệp nhận được bị sai mã kiểm tra, máy trạm bỏ tệp đó và quầy báo cần gửi lại.
@@ -228,6 +242,7 @@ Các mục dưới đây ở Cài đặt › Máy trạm. Thay đổi được g
 <tr><th>Khung</th><th>Tùy chọn</th><th>Mặc định</th></tr>
 <tr><td>Đăng nhập lại</td><td>Tự động đăng nhập lại các máy trạm đang đăng nhập khách vãng lai bị khởi động lại. Tắt thì máy chờ quầy bấm Đăng nhập lại (mục 5.7), tránh khách cố tình khởi động lại máy.</td><td>Bật</td></tr>
 <tr><td>Khóa màn hình</td><td>Tắt chức năng khóa màn hình máy trạm của người dùng (khách không tự khóa màn hình được). Áp ngay cả với khách đang chơi.</td><td>Tắt (khách được khóa)</td></tr>
+<tr><td>Gọi dịch vụ</td><td>Tự mở hộp Gọi dịch vụ khi khách bắt đầu sử dụng máy (hội viên, khách vãng lai, Thẻ Combo), mỗi phiên một lần. Hộp mở sau hộp nhắc Mật khẩu yếu và hộp Thông tin phòng máy nếu có. Đổi ô thì áp từ phiên sau.</td><td>Tắt</td></tr>
 <tr><td>Lịch sử giao tiếp các phiên sử dụng trước</td><td>Xóa: tin nhắn bị xóa khi phiên kết thúc. Lưu: giữ lại.</td><td>Xóa</td></tr>
 </table>
 

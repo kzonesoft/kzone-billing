@@ -37,7 +37,7 @@ Máy quầy còn chiếu được **sơ đồ phòng máy** lên tivi hoặc mà
 Cách làm việc quen thuộc với người đã từng quản lý phòng máy, nên nhân viên làm được ngay. Giao diện hiện đại, gọn gàng, ưu tiên các thao tác làm hằng ngày ở quầy.
 
 <p align="center">
-  <img src="images/quay-may-tram.png" alt="Màn hình quầy: danh sách máy trạm" width="100%">
+  <img src="huong-dan/anh/h5-01.png" alt="Màn hình quầy: danh sách máy trạm" width="100%">
   <br><sub>Màn hình quầy: danh sách máy trạm</sub>
 </p>
 
@@ -66,8 +66,8 @@ Cách làm việc quen thuộc với người đã từng quản lý phòng máy
 - Nâng cấp phần mềm máy trạm ngay từ quầy, không phải đi từng máy.
 
 **Sơ đồ phòng máy trên tivi**
-- Cửa sổ sơ đồ dựng khối 2.5D như nhìn từ cửa vào, chiếu lên tivi hoặc màn hình thứ hai cắm vào máy quầy.
-- Máy hiện theo ba trạng thái dễ nhìn từ xa: **Trống**, **Đang dùng**, **Sắp trống** (còn dưới 5 phút, kèm số phút còn lại); đầu cửa sổ đếm số máy từng loại.
+- Cửa sổ sơ đồ nhìn từ trên xuống, nền tối, chiếu lên tivi hoặc màn hình thứ hai cắm vào máy quầy.
+- Máy hiện theo ba trạng thái dễ nhìn từ xa: **Trống**, **Đang dùng**, **Sắp trống** (còn 5 phút trở xuống, kèm số phút còn lại); đầu cửa sổ đếm số máy từng loại, cạnh tên mỗi khu ghi số máy trống.
 - Vẽ đúng phòng thật: nhiều tầng, khu, dãy bàn, quầy, lối vào, cầu thang, WC, màn chiếu. Người Quản Lý tự xếp bằng kéo thả, đổi cỡ, hoàn tác trên trang Sửa sơ đồ.
 - Chỉ để khách xem: không hiện tên khách hay số tiền. Tự chuyển tầng, toàn màn hình, tự mở khi khởi động quầy và nhớ màn hình đã đặt; khi quầy khóa, sơ đồ tạm dừng cập nhật.
 
@@ -85,11 +85,22 @@ Cách làm việc quen thuộc với người đã từng quản lý phòng máy
 
 ## Hình ảnh
 
+**Máy quầy**
+
 | | |
 |---|---|
-| <img src="images/hoi-vien.png" alt="Quản lý hội viên"><br><sub>Quản lý hội viên</sub> | <img src="images/ban-hang.png" alt="Gọi món cho máy trạm"><br><sub>Gọi món cho máy trạm</sub> |
-| <img src="images/bao-cao.png" alt="Báo cáo doanh thu"><br><sub>Báo cáo doanh thu</sub> | <img src="images/gia.png" alt="Giá theo nhóm máy và khung giờ"><br><sub>Giá theo nhóm máy và khung giờ</sub> |
+| <img src="huong-dan/anh/h6-01.png" alt="Quản lý hội viên"><br><sub>Quản lý hội viên</sub> | <img src="huong-dan/anh/h11-04.png" alt="Báo cáo doanh thu"><br><sub>Báo cáo doanh thu</sub> |
+| <img src="huong-dan/anh/h7-04.png" alt="Dịch vụ của một máy tại quầy"><br><sub>Dịch vụ của một máy tại quầy: nhận món, gọi hộ, thu tiền</sub> | <img src="images/quan-ly-mat-hang.png" alt="Quản lý mặt hàng"><br><sub>Quản lý mặt hàng: nhóm món, giá, tồn kho</sub> |
+| <img src="huong-dan/anh/h4-05.png" alt="Giá theo nhóm máy và khung giờ"><br><sub>Giá theo nhóm máy và khung giờ</sub> | <img src="huong-dan/anh/h7-06.png" alt="Nhập kho"><br><sub>Nhập kho</sub> |
 | <img src="images/so-do-phong-may.png" alt="Sơ đồ phòng máy chiếu lên tivi"><br><sub>Sơ đồ phòng máy chiếu lên tivi</sub> | <img src="images/sua-so-do.png" alt="Sửa sơ đồ phòng máy bằng kéo thả"><br><sub>Sửa sơ đồ phòng máy bằng kéo thả</sub> |
+
+**Máy trạm, phía khách**
+
+<p align="center">
+  <img src="images/ban-hang.png" alt="Khách gọi món trên máy trạm" width="74%">
+  <img src="images/bang-dieu-khien.png" alt="Bảng điều khiển của khách trên máy trạm" width="22%">
+  <br><sub>Khách gọi món ngay trên máy trạm · Bảng điều khiển: giờ đã dùng, tiền phải trả, dịch vụ, nhắn tin với quầy</sub>
+</p>
 
 ## Yêu cầu hệ thống
 

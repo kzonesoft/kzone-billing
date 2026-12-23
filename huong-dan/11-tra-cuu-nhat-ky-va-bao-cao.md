@@ -8,7 +8,7 @@ Cột bên trái của trang Tra cứu có hai khối:
 
 <table>
 <tr><th>Khối</th><th>Mục</th><th>Ai mở được</th></tr>
-<tr><td><b>Nhật ký</b></td><td>Giao dịch · Hệ thống · Website · Chặn · Máy chủ</td><td>Mọi người trực; riêng <b>Máy chủ</b> chỉ Người Quản Lý.</td></tr>
+<tr><td><b>Nhật ký</b></td><td>Giao dịch · Hệ thống · Dòng thời gian · Website · Chặn · Máy chủ</td><td>Mọi người trực; riêng <b>Máy chủ</b> chỉ Người Quản Lý.</td></tr>
 <tr><td><b>Báo cáo</b></td><td>Doanh thu · Sử dụng máy · Tặng · Hội viên · Công nợ · Kho</td><td>Theo quyền báo cáo của từng người (mục 11.5). Nhóm Công nợ luôn mở được.</td></tr>
 </table>
 
@@ -98,7 +98,7 @@ Sửa hình thức không đổi số tiền, số dư, thời điểm hay ngư�
 
 Nút **Xem tất cả công nợ** ở góc phải mở thẳng Tra cứu › Báo cáo › Công nợ ở cách xem Khoản chưa thu (mục [11.10](#1110-công-nợ)); đây là nơi thu các khoản còn nợ.
 
-## 11.3 Nhật ký hệ thống, website, chặn, máy chủ
+## 11.3 Nhật ký hệ thống, dòng thời gian, website, chặn, máy chủ
 
 ### Nhật ký hệ thống
 
@@ -106,14 +106,45 @@ Tra cứu › Nhật ký › **Hệ thống**. Mỗi lần một máy đổi tì
 
 <table>
 <tr><th>Cột</th><th>Nghĩa</th></tr>
-<tr><td>Máy, Người dùng</td><td>Tên máy; người dùng là tên đăng nhập hội viên, ADMIN, hay tên máy (khách vãng lai). Trống khi máy không có phiên.</td></tr>
+<tr><td>Máy, Người dùng</td><td>Tên máy và người dùng của phiên, ghi giống cột Tên người dùng của lưới máy: hội viên, khách Thẻ Combo, nhân viên là tên đăng nhập; máy đăng nhập quyền ADMIN hay người quản lý máy trạm là tên tài khoản người quản lý máy trạm; khách vãng lai là tên máy. Dòng Cảnh báo, Mất kết nối xảy ra lúc máy đang có phiên cũng ghi người dùng của phiên đó. Dòng Sẵn sàng, dòng Cảnh báo và dòng Mất kết nối của máy trống thì để trống. Hội viên đổi tên đăng nhập thì các dòng cũ cũng hiện tên mới.</td></tr>
 <tr><td>Ngày, Thời gian</td><td>Lúc máy vào tình trạng này.</td></tr>
-<tr><td>Tình trạng</td><td>Đang sử dụng (một dòng cho cả phiên) · Sẵn sàng · Cảnh báo (máy có phiên mà mất liên lạc) · Mất kết nối. Chữ và màu như cột Tình trạng của lưới máy.</td></tr>
+<tr><td>Tình trạng</td><td>Đang sử dụng (một dòng cho cả phiên) · Sẵn sàng · Cảnh báo (máy có phiên mà mất liên lạc, hoặc máy Không phản hồi) · Mất kết nối. Chữ và màu như cột Tình trạng của lưới máy.</td></tr>
 <tr><td>Đã dùng</td><td>Thời gian ở tình trạng đó; dòng phiên đang chạy cập nhật mỗi phút.</td></tr>
 <tr><td>Ghi chú</td><td>Lý do chuyển sang tình trạng này: "Đăng nhập", "Tính tiền", "Thanh toán", "Đăng xuất", "Hết giờ!", "Khóa máy trạm", "Ngưng sử dụng", "Đổi máy", "Chuyển tiền", "Mất liên lạc", "Máy tắt", "Không phản hồi", "Máy trạm khởi động lại", "Kết nối lại", "Xóa hội viên".</td></tr>
 </table>
 
-Tìm theo **Người dùng** hoặc **Tên máy**. Khi đổi máy, dòng ở máy cũ đóng lại và một dòng mới mở ở máy mới, đếm tiếp số phút của phiên. Máy chủ tắt rồi bật lại không làm mất hay cắt dòng đang mở.
+Ô tìm nhận tên người dùng hoặc tên máy. Khi đổi máy, dòng ở máy cũ đóng lại và một dòng mới mở ở máy mới, đếm tiếp số phút của phiên. Máy chủ tắt rồi bật lại không làm mất hay cắt dòng đang mở.
+
+Muốn nhìn cả ngày một lượt thay vì đọc từng dòng, hãy mở **Dòng thời gian** (mục dưới).
+
+### Dòng thời gian
+
+Tra cứu › Nhật ký › **Dòng thời gian**. Đây là Nhật ký hệ thống của một ngày, vẽ thành dải giờ theo từng máy: nhìn qua là biết máy nào trống, ai ngồi máy nào, từ mấy giờ tới mấy giờ. Trang chỉ để xem, không xóa nhật ký và không hiện số tiền; ai đăng nhập quầy cũng mở được.
+
+<p align="center"><img src="anh/h11-03.png" alt="Dòng thời gian"><br><sub>Hình 11.3 Dòng thời gian</sub></p>
+
+Thanh lọc ở trên cùng:
+
+- **Ngày**: mặc định hôm nay. Nút ‹ › lùi, tiến một ngày; không chọn được ngày sau hôm nay. Xem hôm nay thì trang tự cập nhật mỗi phút; bấm **Làm mới** nếu muốn cập nhật ngay.
+- Ô **Tìm máy, người dùng**: chỉ giữ lại các máy có tên, hoặc có người dùng trên thanh đang hiện, khớp với chữ đã gõ (không phân biệt chữ hoa, chữ thường).
+- **Nhóm máy**: xem mọi nhóm máy hay chỉ một nhóm.
+
+Cách đọc:
+
+- Mỗi máy một hàng, gom theo nhóm máy; dòng nhóm ghi số máy và số phiên trong ngày của nhóm. Cột trái ghi tên máy và số phiên của máy trong ngày. Xem hôm nay thì biểu tượng máy mang màu tình trạng hiện tại như ở lưới máy.
+- Trục giờ chạy từ 00:00 tới 24:00, vừa đúng bề ngang màn hình nên thấy cả ngày mà không phải cuộn (chỉ khi màn hình quá hẹp hay bật Chữ lớn mới phải cuộn ngang). Xem hôm nay thì có vạch giờ hiện tại, phần sau giờ hiện tại gạch chéo mờ.
+- **Thanh xanh** là khoảng máy được tính giờ, cùng số với cột Đã dùng và báo cáo Sử dụng máy. Thanh của hội viên, khách Thẻ Combo, nhân viên và người quản lý máy trạm nền xanh nhạt, chữ đậm, ghi tên đăng nhập; thanh của khách vãng lai nền rất nhạt, chữ mờ, ghi "Khách". Thanh hẹp quá thì không ghi chữ.
+- **Khối xám** là lúc máy tắt hoặc mất kết nối, kể cả khi phiên vẫn còn mở mà không tính giờ (máy tắt, khởi động lại, Ngưng sử dụng). Lúc máy Sẵn sàng thì để trống.
+- Phiên chỉ dài vài giây, vài phút mà nằm kẹp giữa hai phiên khác có thể không đủ chỗ vẽ thanh riêng. Chân trang ghi số phiên quá ngắn không hiện; các phiên này vẫn có đủ trong Nhật ký hệ thống.
+
+Rê chuột lên một thanh để xem chi tiết: người dùng và loại phiên, giờ vào, giờ ra, thời gian được tính giờ, lý do vào và ra (như cột Ghi chú của Nhật ký hệ thống), số lần mất liên lạc nếu có. Phiên còn mở và đang tính giờ ghi "đang dùng"; phiên còn mở mà máy đã tắt hay mất liên lạc ghi "dừng ở hh:mm", khoảng sau đó không tính giờ. Cùng lúc, một vạch dọc chạy theo chuột qua mọi hàng; đầu trục ghi giờ ở vạch và số máy đang được tính giờ lúc đó.
+
+Chân trang tóm tắt các máy đang hiện (theo Nhóm máy và ô tìm): số máy, số phiên trong ngày, giờ **Đông nhất**, số máy chưa dùng trong ngày, kèm chú thích màu. Giờ đông nhất là khung 15 phút có nhiều máy được tính giờ cùng lúc nhất; ví dụ "Đông nhất 10:45, 3/4 máy" nghĩa là trong khoảng 10:45–11:00 có lúc 3 trên 4 máy đang dùng.
+
+> [!NOTE]
+> **Khi nào dùng Dòng thời gian**
+>
+> Khách thắc mắc giờ chơi: gõ tên hội viên vào ô tìm, rê chuột lên thanh để xem giờ vào, giờ ra và những lúc máy mất liên lạc. Muốn biết giờ cao điểm để xếp người trực: xem dòng Đông nhất qua vài ngày. Muốn biết máy nào ít người ngồi: xem cột số phiên và số máy chưa dùng trong ngày.
 
 ### Nhật ký website
 
@@ -196,7 +227,7 @@ Người Quản Lý xem được mọi báo cáo. Nhân viên mới tạo không
 
 Mọi báo cáo dùng chung một khuôn: thanh lọc hai hàng, rồi bảng số liệu.
 
-<p align="center"><img src="anh/h11-03.png" alt="Thanh lọc và đầu báo cáo"><br><sub>Hình 11.3 Thanh lọc và đầu báo cáo</sub></p>
+<p align="center"><img src="anh/h11-04.png" alt="Thanh lọc và đầu báo cáo"><br><sub>Hình 11.4 Thanh lọc và đầu báo cáo</sub></p>
 
 - **Hàng trên — xem gì, khoảng nào**: Cách xem, Từ (ngày, giờ), Đến (ngày, giờ); ở góc phải là **In** và **Lưu**.
 - **Hàng dưới — lọc gì**: các ô lọc của cách xem đang chọn (Hình thức, Nhân viên, Nhóm dịch vụ, Dịch vụ…), rồi nút **Xem**. Ô không dùng được ở lựa chọn hiện tại thì mờ đi.
@@ -297,7 +328,7 @@ Những khoản **không** vào Doanh thu: hội viên chơi máy (tiền đã t
 >
 > Số tiền máy tính là số phần mềm tính ra; Số tiền thực thu là số quầy thu thật, sau khi làm tròn hoặc sau khi nhân viên sửa thực thu. Hai số chênh nhiều là dấu hiệu nên xem Nhật ký máy chủ (Tình trạng "Sửa số tiền thực thu"). Nếu thực thu bị sửa xuống thấp hơn tiền dịch vụ của lần thu đó thì dòng Tiền giờ máy mang số âm: tiền món vẫn ghi đủ ở Dịch vụ.
 
-<p align="center"><img src="anh/h11-04.png" alt="Tách chuyển khoản theo tài khoản nhận"><br><sub>Hình 11.4 Tách chuyển khoản theo tài khoản nhận</sub></p>
+<p align="center"><img src="anh/h11-05.png" alt="Tách chuyển khoản theo tài khoản nhận"><br><sub>Hình 11.5 Tách chuyển khoản theo tài khoản nhận</sub></p>
 
 ## 11.9 Sử dụng máy, Tặng, Hội viên
 
@@ -313,6 +344,7 @@ Những khoản **không** vào Doanh thu: hội viên chơi máy (tiền đã t
 - Theo máy chỉ cộng tiền **đã thu và gắn với máy**. Phiên hội viên, Thẻ Combo có số phút nhưng Tiền giờ máy là 0 (tiền đã tính lúc nạp, lúc bán thẻ). Vì vậy Tổng cộng của Theo máy luôn nhỏ hơn Doanh thu khi có nạp tiền, trả nợ, bán thẻ, bán cho khách không dùng máy… (mục [11.12](#1112-đối-soát-tiền-cuối-ca)).
 - Theo hội viên là tiền **trừ từ tài khoản** hội viên khi chơi, không phải tiền quầy thu vào; đừng cộng nó với Doanh thu.
 - Hai ô "lớn hơn" của Theo hội viên mặc định là 0, nên chỉ liệt kê hội viên có dùng máy. Muốn tìm hội viên chơi nhiều, đặt vd Thời gian (phút) &gt; 600.
+- Nhân viên không có quyền xem thông tin liên hệ thì cột Điện thoại để trống, ở cả báo cáo Công nợ hội viên.
 
 ### Tặng
 
@@ -348,7 +380,7 @@ Thu một hay nhiều khoản:
 
 Một lần Thanh toán là một lần thu với một hình thức. Nếu các khoản của hai khách trả theo hai cách khác nhau, thu riêng từng khách. Thu xong, dòng hết đỏ; ngày giờ thanh toán và cột Nhân viên đổi thành lúc thu và người thu; tiền được tính vào Doanh thu tại lúc thu. Menu chuột phải còn có Chi tiết, Nhật ký chuyển phí, Sao chép, Xem mẫu tin gần nhất. Bấm **Làm mới** để thấy khoản nợ mới phát sinh.
 
-<p align="center"><img src="anh/h11-05.png" alt="Thu các khoản chưa thu"><br><sub>Hình 11.5 Thu các khoản chưa thu</sub></p>
+<p align="center"><img src="anh/h11-06.png" alt="Thu các khoản chưa thu"><br><sub>Hình 11.6 Thu các khoản chưa thu</sub></p>
 
 ### Công nợ hội viên
 
@@ -441,6 +473,49 @@ Những số **không** bằng nhau, và vì sao:
 - **Xuất kho** khác Dịch vụ: chi tiết vì tính theo lúc giao món và gồm cả món chưa thu.
 - **Nạp tiền hội viên (Tất cả)** lớn hơn hàng Nạp tiền hội viên của Doanh thu đúng bằng phần Nạp thẻ.
 - **Số đã đếm lúc giao ca khác số xem lại hôm sau**: có người Sửa hình thức hay Xóa nhật ký giao dịch xen giữa. Xem Nhật ký máy chủ.
+
+## 11.13 Xem báo cáo từ xa trên điện thoại
+
+Chủ quán xem quán có đông không, máy nào trục trặc và doanh thu trên điện thoại hay máy tính, không cần ngồi ở quầy. Trang chỉ để xem: không thao tác nào trên trang đổi được dữ liệu.
+
+### Bật
+
+1. Người Quản Lý mở Cài đặt › Dữ liệu › **Xem báo cáo từ xa**.
+2. Tích **Bật xem báo cáo từ xa**, bấm Lưu. Tài khoản Người Quản Lý phải có mật khẩu (mục [12.7](12-cai-dat-du-lieu-va-an-toan.md#127-mật-khẩu-người-quản-lý)); chưa có thì quầy báo và không cho Lưu.
+3. Dòng **Trạng thái** phải là "Đang mở ở cổng 25252". "Cổng đang bị chương trình khác dùng" là có phần mềm khác chiếm cổng đó trên máy chủ; dịch vụ tự thử lại mỗi phút, hoặc đổi sang cổng khác (dưới).
+
+### Đổi cổng (tùy chọn)
+
+Ô **Cổng** mặc định 25252, nhận 1 tới 65535 trừ 25250 (cổng của máy trạm và quầy). Cổng 80 thì gõ địa chỉ không cần ghi cổng (http://192.168.1.10), nhưng cổng 80 hay bị phần mềm khác trên máy chủ dùng. Đổi cổng khi đang bật thì mọi trình duyệt phải đăng nhập lại.
+
+Bộ cài chỉ mở cổng 25252 trên tường lửa Windows. Dùng cổng khác thì mở cổng đó trên máy chủ: mở **Windows Defender Firewall with Advanced Security** › Inbound Rules › New Rule › Port › TCP, ô Specific local ports gõ cổng mới › Allow the connection › chọn cả Domain, Private, Public › đặt tên (vd "Kzone Billing Web 8080"). Hoặc chạy trong cửa sổ lệnh quyền quản trị:
+
+netsh advfirewall firewall add rule name="Kzone Billing Web 8080" dir=in action=allow protocol=TCP localport=8080
+
+### Xem trong quán
+
+Điện thoại bắt Wi-Fi của quán, mở trình duyệt, gõ một địa chỉ ở mục **Địa chỉ trong quán** của khối trên (dạng http://192.168.1.10:25252, theo cổng đã lưu). Muốn thử ngay trên máy chủ thì bấm vào địa chỉ đó trong khối: trang mở trên trình duyệt mặc định của máy chủ. Đăng nhập bằng **tên và mật khẩu của tài khoản Người Quản Lý** (như khi đăng nhập quầy); tài khoản nhân viên không đăng nhập được. Trình duyệt nhớ đăng nhập 30 ngày.
+
+- Trang **Máy trạm**: số máy đang sử dụng, tỉ lệ, lưới máy theo nhóm. Bấm một nút đếm để chỉ xem máy ở tình trạng đó; bấm một ô máy để xem giờ bắt đầu, thời gian đã dùng.
+- Trang **Doanh thu**: chọn Hôm nay, Hôm qua, 7 ngày, Tháng này, Tháng trước hay Chọn ngày (tối đa 31 ngày). Số liệu giống hệt Tra cứu › Báo cáo › Doanh thu cùng khoảng ngày (mục [11.8](#118-nhóm-doanh-thu), 11.12).
+- Bấm nút Làm mới ở góc trên để lấy số mới; mở lại tab trên điện thoại cũng tự lấy số mới.
+
+Ngày giờ trên trang là giờ của máy chủ. Sai mật khẩu 5 lần trong 15 phút thì địa chỉ đó bị chặn 15 phút. Tắt ô Bật, đổi cổng, đổi mật khẩu Người Quản Lý hay khởi động lại dịch vụ thì mọi trình duyệt phải đăng nhập lại.
+
+### Xem ngoài quán (tùy chọn)
+
+> [!IMPORTANT]
+> **Kết nối không mã hóa**
+>
+> Trang dùng kết nối thường (http), không mã hóa: người bắt được gói tin trên đường truyền đọc được số liệu và **mật khẩu Người Quản Lý**. Mật khẩu đó chỉ đăng nhập quầy được khi ngồi ở chính máy chủ, nhưng nên đặt mật khẩu Người Quản Lý khác mọi mật khẩu khác. Mở cổng ra Internet là để máy lạ cũng gõ cửa được máy chủ; chỉ mở khi thật cần, và tắt ô Bật khi không dùng.
+
+1. Đặt **IP LAN cố định** cho máy chủ (trên modem hay trong Windows), để địa chỉ ở mục Địa chỉ trong quán không đổi sau khi khởi động lại.
+2. Vào trang quản trị của modem, mục chuyển cổng (Port Forwarding, NAT, Virtual Server): chuyển cổng ngoài (tùy chọn, vd 25252) về **IP máy chủ, cổng ở ô Cổng** (mặc định 25252), giao thức TCP.
+3. Xem địa chỉ WAN trên modem. Nếu nó khác địa chỉ công cộng (trang tra "IP của tôi" trên điện thoại khi bắt Wi-Fi quán) thì đường truyền đang dùng CGNAT: không mở cổng được, phải hỏi nhà mạng xin IP công cộng.
+4. IP công cộng của quán thường đổi theo ngày: dùng dịch vụ tên miền động (DDNS) có sẵn trên modem để có một tên cố định.
+5. Ngoài quán, mở http://&lt;IP công cộng hay tên DDNS&gt;:&lt;cổng ngoài&gt;. Chỉ dùng được địa chỉ IPv4.
+
+Trong quán vẫn dùng địa chỉ LAN: nhiều modem không cho điện thoại trong quán đi vòng qua địa chỉ công cộng của chính quán.
 
 ---
 

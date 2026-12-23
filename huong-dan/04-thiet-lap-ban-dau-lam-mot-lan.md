@@ -22,7 +22,7 @@ Vào **Cài đặt › Quầy › Thông tin phòng máy**. Điền các ô rồ
 Các thông tin này được in lên giấy tờ đưa cho khách:
 
 - **Hóa đơn tính tiền** của khách vãng lai: Tên phòng máy, Địa chỉ, Điện thoại.
-- **Hóa đơn dịch vụ**: Địa chỉ, Điện thoại.
+- **Hóa đơn dịch vụ**: Tên phòng máy, Địa chỉ, Điện thoại.
 - **Thẻ nạp tiền**, **thẻ tài khoản tự động** khi bạn chọn in kèm thông tin phòng máy, và **phiếu Thẻ Combo** khi bật ô "In thông tin phòng máy trên phiếu" (xem dưới).
 
 Ô nào để trống thì dòng đó không in.
@@ -194,7 +194,7 @@ Tặng thêm tiền khi hội viên nạp. Chọn **một** trong ba hình thứ
 <table>
 <tr><th>Hình thức</th><th>Cách tặng</th><th>Ví dụ</th></tr>
 <tr><td>Chính sách tặng ngay – Tiền tặng theo số tiền nạp</td><td>Nhiều mức "Số tiền nạp → Tặng thêm". Số nạp được chia từ mức cao nhất xuống, mỗi mức dùng được nhiều lần.</td><td>Mức 20.000 tặng 2.000, mức 50.000 tặng 10.000. Nạp 60.000 tặng 10.000; nạp 70.000 tặng 12.000; nạp 120.000 tặng 22.000.</td></tr>
-<tr><td>Chính sách tặng ngay – Phần trăm trên số tiền nạp</td><td>Nhiều mức "Tiền nạp đến (&gt;=) → Tặng thêm (%)". Lấy mức cao nhất đạt được, nhân với toàn bộ số nạp.</td><td>Từ 20.000 tặng 10%, từ 50.000 tặng 20%. Nạp 70.000 tặng 14.000.</td></tr>
+<tr><td>Chính sách tặng ngay – Phần trăm trên số tiền nạp</td><td>Nhiều mức "Tiền nạp đến (&gt;=) → Tặng thêm %"; dưới ô có ví dụ ra số tiền để bạn kiểm lại trước khi Thêm. Lấy mức cao nhất đạt được, nhân với toàn bộ số nạp. Nhập được quá 100%, ví dụ 150% là nạp 50.000 tặng 75.000.</td><td>Từ 20.000 tặng 10%, từ 50.000 tặng 20%. Nạp 70.000 tặng 14.000.</td></tr>
 <tr><td>Chính sách tích lũy</td><td>"Tích lũy được" X, "Tặng thêm" Y: cứ tổng tiền nạp trong Thời gian khuyến mãi đủ thêm X thì tặng Y.</td><td>X = 50.000, Y = 5.000: nạp 30.000 (chưa tặng), nạp tiếp 30.000 (tổng 60.000, tặng 5.000), nạp tiếp 40.000 (tổng 100.000, tặng thêm 5.000).</td></tr>
 </table>
 
@@ -235,7 +235,7 @@ Tính tiền chung nhiều máy (gom chung): mỗi máy làm tròn riêng rồi 
 - Quầy nhập số tiền (hoặc thời gian), phần mềm đổi ra thời gian: thời gian = tiền × 60 ÷ giá giờ, bỏ phần lẻ phút. Ví dụ 10.000 đ ở 3.000 đ/giờ được 3 giờ 20 phút; ở 3.600 đ/giờ được 2 giờ 46 phút.
 - Thu đúng số tiền khách đưa, không làm tròn. Hết giờ máy tự khóa. Mua thêm bằng Ghi giờ tính phí.
 - Cả phiên giữ một giá: giá lúc đăng nhập (kể cả nếu lúc đó đang trong khung giờ), không đổi theo khung giờ sau đó, không áp giảm giá theo thời gian hay khuyến mãi dùng nhiều.
-- Khách về sớm: chỉ trả lại tiền thừa khi bật ô "Trả lại tiền khi ngưng sử dụng" (mục [4.6](#46-giá-thấp-nhất-làm-tròn-trần-một-lần-nhập)). Số trả lại = tiền trả trước − tiền của phần đã dùng (đã làm tròn). Ví dụ mua 1.800 đ, dùng 6 phút (300 đ, làm tròn thành 500 đ): trả lại 1.300 đ. Mua 2.000 đ, dùng 4 phút (200 đ, làm tròn thành 0 đ): trả lại 2.000 đ.
+- Khách về sớm: chỉ trả lại tiền thừa khi bật ô "Trả lại tiền khi ngưng sử dụng" (mục [4.6](#46-giá-thấp-nhất-làm-tròn-trần-một-lần-nhập-mệnh-giá-cộng-nhanh)). Số trả lại = tiền trả trước − tiền của phần đã dùng (đã làm tròn). Ví dụ mua 1.800 đ, dùng 6 phút (300 đ, làm tròn thành 500 đ): trả lại 1.300 đ. Mua 2.000 đ, dùng 4 phút (200 đ, làm tròn thành 0 đ): trả lại 2.000 đ.
 
 ### Hội viên
 
@@ -259,9 +259,9 @@ Phiên vắt qua hai khung giờ được tính theo từng phần, mỗi phút 
 
 <p align="center"><img src="anh/h4-06.png" alt="Số tiền máy tính và số tiền thực thu"><br><sub>Hình 4.6 Số tiền máy tính và số tiền thực thu</sub></p>
 
-## 4.6 Giá thấp nhất, làm tròn, trần một lần nhập
+## 4.6 Giá thấp nhất, làm tròn, trần một lần nhập, mệnh giá cộng nhanh
 
-Vào **Cài đặt › Tính tiền › Giá và làm tròn**. Mục có ba khối, mỗi khối lưu riêng bằng nút **Lưu** của khối.
+Vào **Cài đặt › Tính tiền › Giá và làm tròn**. Mục có bốn khối, mỗi khối lưu riêng bằng nút **Lưu** của khối.
 
 ### Giá tiền thấp nhất | Thiết lập thanh toán
 
@@ -294,11 +294,15 @@ Chỉ Người Quản Lý sửa được. Ô **Số tiền tối đa một lần
 
 Nếu gõ quá trần, ô báo "Số tiền một lần không được vượt quá …" và nút xác nhận bị tắt cho tới khi bạn sửa lại. Trần giúp tránh gõ thừa số 0 (100.000 thành 1.000.000). Tiền khuyến mãi nạp cộng sau, không tính vào trần.
 
+### Mệnh giá cộng nhanh
+
+Chỉ Người Quản Lý sửa được. Ô **Mệnh giá** là các nút cộng nhanh bên phải ô Số tiền ở các hộp Đăng nhập (trả tiền trước), Ghi giờ Tính phí và Nạp tiền hội viên. Ghi các mức cách nhau bằng dấu phẩy, ví dụ **1.000, 2.000, 5.000, 10.000, 20.000, 50.000, 100.000**. Tối đa 9 mức, mỗi mức từ 1.000 đ tới 500.000 đ và không quá trần một lần nhập (hạ trần xuống dưới một mức thì nút đó tắt). Mặc định 5.000, 10.000, 20.000, 50.000, 100.000, 200.000, 500.000. Lưu xong các nút đổi ngay ở mọi hộp, xếp từ nhỏ tới lớn; mức gõ trùng chỉ giữ một.
+
 <p align="center"><img src="anh/h4-07.png" alt="Giá và làm tròn"><br><sub>Hình 4.7 Giá và làm tròn</sub></p>
 
 ## 4.7 Nhận chuyển khoản
 
-Nếu quán nhận tiền chuyển khoản, hãy khai báo tài khoản ngân hàng để quầy hiện mã QR ở các hộp thu tiền (khách quét là chuyển đúng số). Vào **Cài đặt › Tính tiền › Chuyển khoản**. Chỉ Người Quản Lý sửa được. Sau khi cài, quán ở chế độ "Không nhận chuyển khoản".
+Nếu quán nhận tiền chuyển khoản, hãy khai báo tài khoản ngân hàng để quầy hiện mã QR ở các hộp thu tiền (khách quét là chuyển đúng số). Vào **Cài đặt › Tính tiền › Chuyển khoản**. Người Quản Lý sửa được; nhân viên chỉ sửa được khi có quyền **Chuyển khoản** (mục [4.8](#48-nhân-viên-và-phân-quyền)). Sau khi cài, quán ở chế độ "Không nhận chuyển khoản".
 
 ### Bước 1: Tài khoản nhận tiền
 
@@ -306,6 +310,16 @@ Nếu quán nhận tiền chuyển khoản, hãy khai báo tài khoản ngân h�
 2. Chọn **Ngân hàng** (mỗi ngân hàng chỉ một tài khoản), nhập **Số tài khoản** (chữ số hoặc chữ cái không dấu, tối đa 19 ký tự) và **Tên chủ tài khoản** (tên này chỉ để hiện cạnh mã).
 3. Bấm **Xem QR** để hiện mã thử với số tiền 10.000 đ. Dùng ứng dụng ngân hàng trên điện thoại quét thử, kiểm tra tên chủ tài khoản có đúng không rồi bấm **Ẩn QR**. Không cần chuyển thật.
 4. Lặp lại nếu quán có nhiều tài khoản.
+
+Ngân hàng có chữ "(chưa xác nhận)" sau tên là ngân hàng VietQR chưa xác nhận nhận tiền bằng mã: hãy bấm Xem QR và quét thử bằng ứng dụng trước khi dùng.
+
+### Mã QR khác
+
+Nếu đơn vị nhận tiền không có trong danh sách ngân hàng (mã QR cửa hàng của ví điện tử, đơn vị thanh toán ngoài NAPAS…), chọn **Mã QR khác** ở cuối ô Ngân hàng, bấm **Tải ảnh QR** rồi chọn ảnh mã nhận tiền (PNG, JPG, BMP, GIF, WebP). Quầy đọc mã ngay trên máy, ảnh không được gửi đi đâu. Dòng này không có tên chủ tài khoản. Muốn thay mã thì bấm **Đổi ảnh**.
+
+- Dùng mã nhận tiền **không kèm số tiền**. Mã đã kèm số tiền hay mã chỉ dùng một lần sẽ bị từ chối.
+- Khách quét mã này phải **tự nhập số tiền**, vì Kzone không sửa mã do đơn vị khác cấp. Hộp thu tiền hiện mã cùng số tiền chữ lớn để khách nhập theo.
+- Cột Số tài khoản ghi "Mã thanh toán chuẩn" hoặc "Mã không theo chuẩn". Với mã không theo chuẩn, hãy bấm Xem QR và quét thử bằng ứng dụng trước khi dùng.
 
 ### Bước 2: Cách nhận
 
@@ -330,7 +344,7 @@ Dòng **Trạng thái** cho biết tài khoản đang nhận (vd "Đang nhận V
 > [!NOTE]
 > **Mã đã hiện là cam kết**
 >
-> Hộp thu tiền đang mở lúc tới giờ đổi tài khoản vẫn giữ mã đã hiện cho khách. Yêu cầu nạp tiền, đơn chuyển khoản giữ tài khoản lúc tạo, kể cả khi bạn đổi cài đặt sau đó. Nhân viên chỉ thấy tên ngân hàng và bốn số cuối; số tài khoản đầy đủ chỉ Người Quản Lý xem.
+> Hộp thu tiền đang mở lúc tới giờ đổi tài khoản vẫn giữ mã đã hiện cho khách. Yêu cầu nạp tiền, đơn chuyển khoản giữ tài khoản lúc tạo, kể cả khi bạn đổi cài đặt sau đó. Nhân viên chỉ thấy tên ngân hàng và bốn số cuối; số tài khoản đầy đủ chỉ Người Quản Lý và nhân viên có quyền Chuyển khoản xem.
 
 <p align="center"><img src="anh/h4-08.png" alt="Cài đặt chuyển khoản"><br><sub>Hình 4.8 Cài đặt chuyển khoản</sub></p>
 
@@ -362,15 +376,16 @@ Vào **Quản lý › Người dùng › Phân quyền nhân viên** (chỉ Ngư
 
 - Cột **Chức năng**: cây quyền chia 12 nhánh (Máy trạm, Hội viên, Nhật ký hệ thống, Nhật ký giao dịch, Nhóm máy, Nhóm người dùng, Dịch vụ, Quản lý ứng dụng, Khống chế website, Nhật ký website, Cài đặt, Báo cáo). Bấm mũi tên để mở, thu nhánh.
 - Mỗi nhân viên một cột ô tích. Tích ô của nhánh là cấp cả nhánh; ô tô đặc nghĩa là nhánh chỉ được cấp một phần.
+- Ô **Tìm quyền** ở đầu trang, bên trái: gõ một phần tên quyền (không cần dấu), bảng nhảy tới dòng khớp và tô dòng đó. Có nhiều dòng khớp thì bấm Enter để tới dòng sau, Shift+Enter để về dòng trước.
 - Cột **Lưu ý** giải thích các quyền dễ hiểu nhầm, ví dụ quyền nào phải đi kèm quyền khác, quyền nào cũng mở chỗ khác. Hãy đọc cột này trước khi cấp.
 
-Tích, bỏ tích xong, bấm **Lưu**; quầy hỏi "Bạn có chắc muốn cập nhật các quyền cho nhân viên hay không ?". Bấm **Hoàn tác** để bỏ các thay đổi chưa lưu.
+Tích, bỏ tích xong, bấm **Lưu**; quầy hỏi "Bạn có chắc muốn cập nhật các quyền cho nhân viên hay không ?". Nếu lần lưu có cấp quyền **Chuyển khoản** cho nhân viên chưa có (kể cả do tích cả nhánh Cài đặt hay Tất cả), quầy hỏi câu khác, nêu tên những người vừa được cấp; bấm Enter là Không. Bấm **Hoàn tác** để bỏ các thay đổi chưa lưu.
 
 ### Quyền của nhân viên mới
 
 Nhân viên mới tạo có sẵn sáu quyền: **Đăng nhập (trả tiền sau)**, **Đăng nhập (trả tiền trước)**, **Ngưng sử dụng**, **Đổi máy trạm ONLINE**, **Chuyển tiền khách vãng lai**, **Nhập tiền âm**. Ngoài ra, mọi nhân viên đều làm được các việc không cần quyền: Tính tiền, Ghi giờ tính phí, đổi máy sang máy trống, thêm hội viên, nạp tiền, gọi món, phục vụ, thanh toán dịch vụ, bán thẻ, xem nhật ký giao dịch của chính mình…
 
-Một số việc **chỉ Người Quản Lý** làm được, không cấp cho nhân viên: phân quyền, nhân viên, sao lưu và khôi phục, làm gọn dữ liệu, giá tiền thấp nhất, trần một lần nhập, chuyển khoản, hình nền màn hình khóa, thẻ nạp tiền, tạo hội viên tự động, nhật ký máy chủ, nâng cấp phiên bản máy trạm.
+Một số việc **chỉ Người Quản Lý** làm được, không cấp cho nhân viên: phân quyền, nhân viên, sao lưu và khôi phục, làm gọn dữ liệu, giá tiền thấp nhất, trần một lần nhập, hình nền màn hình khóa, thẻ nạp tiền, tạo hội viên tự động, nhật ký máy chủ, nâng cấp phiên bản máy trạm.
 
 <table>
 <tr><th>Quyền nên cân nhắc</th><th>Mở việc gì</th></tr>
@@ -379,6 +394,7 @@ Một số việc **chỉ Người Quản Lý** làm được, không cấp cho 
 <tr><td>Cho mượn tiền hội viên</td><td>Cho hội viên mượn tiền (gồm hạn mức tín dụng và số tiền mượn).</td></tr>
 <tr><td>Xóa nhật ký giao dịch, Xóa nhật ký hệ thống</td><td>Xóa dòng nhật ký, làm mất dấu vết; nên để Người Quản Lý giữ quyền này.</td></tr>
 <tr><td>Nhóm người dùng, Nhóm máy, Cách làm tròn tiền</td><td>Đổi giá và cách tính tiền.</td></tr>
+<tr><td>Chuyển khoản</td><td>Đổi được tài khoản nhận tiền của quán. Không nên cấp, trừ quán để nhân viên nhận chuyển khoản vào tài khoản riêng rồi cuối ca nộp lại; đầu ca nhân viên phải tự đổi sang tài khoản của mình. Lúc Lưu, quầy hỏi rõ tên người được cấp.</td></tr>
 <tr><td>Các quyền Báo cáo</td><td>Mở từng cách xem ở Tra cứu. Quyền gốc chỉ cho thấy số do chính mình thu; muốn thấy của mọi nhân viên phải tích thêm quyền "(mọi nhân viên)" đi kèm.</td></tr>
 </table>
 

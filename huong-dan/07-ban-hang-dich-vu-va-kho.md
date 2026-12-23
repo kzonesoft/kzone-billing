@@ -20,11 +20,22 @@ Mở **Quản lý › Dịch vụ, kho › Quản lý mặt hàng**. Sau khi cà
 <tr><td>Giá bán</td><td>Giá một đơn vị gốc.</td></tr>
 <tr><td>Đơn vị gốc</td><td>Đơn vị bán lẻ: lon, ly, phần, gói…</td></tr>
 <tr><td>Số lượng tồn</td><td>Chỉ có số khi món bật Quản lý tồn (mục 7.9); món không theo dõi tồn để trống.</td></tr>
-<tr><td>Nhóm dịch vụ</td><td>Nhóm của món (Thức ăn, Thức uống…).</td></tr>
 <tr><td>Trạng thái</td><td>"Sử dụng" hoặc "Không sử dụng" (món tạm ngừng bán).</td></tr>
 </table>
 
-Hàng nút trên bảng: **Thêm**, **Sửa**, **Xóa**, **Quản lý nhóm**, **Quản lý đơn vị**; bên phải có **Làm mới** và ô lọc theo nhóm. Bấm đúp một dòng để sửa. Nhân viên chỉ thấy các nút mà mình được cấp quyền (nhánh Dịch vụ ở Phân quyền nhân viên).
+Bảng chia theo nhóm dịch vụ (Thức ăn, Thức uống…), mỗi nhóm có một dòng tiêu đề kèm số món.
+
+Trên bảng, từ trái sang: ô **Tìm dịch vụ** (gõ một phần tên, không cần dấu), các nút **Thêm**, **Sửa**, **Xóa**, **Quản lý nhóm**, **Quản lý đơn vị**; bên phải có ô lọc theo nhóm và **Làm mới**. Bấm đúp một dòng để sửa. Nhân viên chỉ thấy các nút mà mình được cấp quyền (nhánh Dịch vụ ở Phân quyền nhân viên).
+
+### Xếp thứ tự món
+
+Đưa món bán chạy lên đầu để khách và nhân viên thấy trước. Thứ tự này dùng cho Gọi dịch vụ ở quầy, Quản lý kho và thực đơn trên máy trạm.
+
+- Kéo dấu **⠿** ở đầu dòng tới chỗ mới rồi thả: lưu ngay. Nhấn <kbd>Esc</kbd> khi đang kéo để hủy.
+- Hoặc bấm chuột phải vào món, chọn **Đưa lên đầu nhóm**, **Lên**, **Xuống**, **Đưa xuống cuối nhóm**.
+- Chỉ xếp được trong cùng một nhóm: khi kéo, các nhóm khác mờ đi. Muốn chuyển món sang nhóm khác thì **Sửa** món rồi chọn nhóm. Thứ tự các nhóm đổi ở Quản lý nhóm (mục [7.2](#72-nhóm-đơn-vị-đơn-vị-quy-đổi)).
+- Không thấy dấu ⠿: xóa chữ ở ô tìm, bấm tiêu đề cột đang sắp tới khi hết mũi tên, hoặc tài khoản chưa có quyền Sửa dịch vụ.
+- Nhóm chưa xếp lần nào thì món theo thứ tự ABC. Nhóm đã xếp thì món mới thêm nằm cuối nhóm.
 
 <p align="center"><img src="anh/h7-01.png" alt="Quản lý mặt hàng"><br><sub>Hình 7.1 Quản lý mặt hàng</sub></p>
 
@@ -65,13 +76,13 @@ Chọn món, bấm **Sửa** (hoặc bấm đúp), đổi các ô rồi bấm **
 
 Sau khi cài, phần mềm có sẵn 4 nhóm (Thức ăn, Thức uống, Thuốc lá, Thẻ) và 12 đơn vị (phần, tô, dĩa, chai, lon, ly, két, thùng, điếu, gói, cây, thẻ).
 
-- **Quản lý nhóm** (hộp "Quản lý nhóm dịch vụ"): Thêm, Sửa, Xóa nhóm; nút **Lên**, **Xuống** đổi thứ tự. Thứ tự nhóm là thứ tự các tab trên thực đơn máy trạm, nên đưa nhóm bán chạy lên đầu. Chỉ xóa được nhóm không còn món nào.
-- **Quản lý đơn vị**: Thêm, Sửa, Xóa đơn vị. Chỉ xóa được đơn vị không còn món nào dùng.
-- **Đơn vị quy đổi**: dùng khi nhập hàng theo thùng, két mà bán lẻ theo lon, chai. Đơn vị quy đổi đặt riêng cho từng món, mở bằng nút **Đơn vị quy đổi** ở trang Nhập kho (mục [7.10](#710-nhập-kho)). Ví dụ món Sting (đơn vị gốc lon): Đơn vị nhập "thùng", Số lượng theo đơn vị gốc 24. Khi đó nhập 2 thùng thì kho tăng 48 lon.
+- **Quản lý nhóm** (hộp "Quản lý nhóm dịch vụ"): gõ tên vào ô trên cùng rồi bấm **Thêm**; sửa, xóa bằng biểu tượng bút chì, thùng rác ở cuối dòng (hoặc nhấp đúp để sửa); kéo dấu **⠿** ở đầu dòng (hoặc bấm chuột phải) để đổi thứ tự. Thứ tự nhóm là thứ tự các tab trên thực đơn máy trạm, nên đưa nhóm bán chạy lên đầu. Chỉ xóa được nhóm không còn món nào.
+- **Quản lý đơn vị**: thêm, sửa, xóa như Quản lý nhóm. Chỉ xóa được đơn vị không còn món nào dùng.
+- **Đơn vị quy đổi**: dùng khi nhập hàng theo thùng, két mà bán lẻ theo lon, chai. Đơn vị quy đổi đặt riêng cho từng món, mở bằng nút **Đơn vị quy đổi** ở trang Nhập kho (mục [7.10](#710-nhập-kho)). Ví dụ món Sting (đơn vị gốc lon): ở hàng trên cùng chọn đơn vị nhập "thùng", gõ 24 cho đúng nghĩa "thùng = 24 lon", rồi bấm **Thêm**. Khi đó nhập 2 thùng thì kho tăng 48 lon. Sửa, xóa như Quản lý nhóm.
 
 ## 7.3 Khách gọi món tại máy trạm, quầy nhận ở Phục vụ
 
-Khách vãng lai và hội viên đang dùng máy bấm **Dịch vụ** trên bảng điều khiển, chọn món theo tab nhóm, có thể ghi một dòng **Ghi chú** cho cả đơn (ví dụ "ít đá", "mang ra sau 10 phút"), rồi bấm **Yêu cầu**. Mỗi lần gọi là một **đơn** có mã dạng **DV12**. Khách chơi bằng Thẻ Combo không gọi món được. Phía khách xem ở mục [13.4](13-may-tram-nhin-tu-phia-khach.md#134-bảng-điều-khiển-trong-phiên).
+Khách vãng lai và hội viên đang dùng máy bấm **Dịch vụ** trên bảng điều khiển, chọn món theo tab nhóm, có thể ghi một dòng **Ghi chú** cho cả đơn (ví dụ "ít đá", "mang ra sau 10 phút"), rồi bấm **Yêu cầu**. Mỗi lần gọi là một **đơn** có mã dạng **DV12**. Khách chơi bằng Thẻ Combo cũng gọi món được, nhưng quầy chỉ Thanh toán hoặc Hủy bỏ món của khách combo (không Chấp nhận để thu sau). Phía khách xem ở mục [13.4](13-may-tram-nhin-tu-phia-khach.md#134-bảng-điều-khiển-trong-phiên).
 
 Khi có đơn mới, quầy:
 
@@ -96,7 +107,8 @@ Muốn thu tiền ngay khi mang món ra (không cần Chấp nhận trước), m
 >
 > Máy trạm không hiện số tồn, nên khách có thể gọi quá số còn trong kho. Khi đó Chấp nhận (và Thanh toán, Cấn trừ) bị chặn, quầy thấy dòng như "+ Sting: tồn [5], gọi [10]." và khách được báo món không đủ hàng. Món vẫn nằm chờ tới khi bạn Hủy bỏ; muốn bán số còn lại thì hủy rồi gọi hộ lại đúng số lượng (mục [7.4](#74-gọi-dịch-vụ-hộ-khách)).
 
-- Món khách gọi được giữ lại kể cả khi quầy đang không có người trực hay máy chủ khởi động lại; chỉ rời khỏi danh sách chờ khi quầy Chấp nhận, Thanh toán, Cấn trừ hay Hủy bỏ.
+- Món khách gọi được giữ lại kể cả khi quầy đang không có người trực hay máy chủ khởi động lại; chỉ rời khỏi danh sách chờ khi quầy Chấp nhận, Thanh toán, Cấn trừ hay Hủy bỏ, hoặc khi phiên của khách kết thúc.
+- Phiên kết thúc hay rời máy (Tính tiền, Xem hóa đơn và thanh toán, Ngưng sử dụng, Khóa máy trạm, khách đăng xuất, hết giờ, hết tiền, máy hội viên tắt…) mà còn món quầy chưa nhận thì các món đó **tự hủy**, như bấm Hủy bỏ. Máy khách vãng lai trả sau tắt rồi chờ Đăng nhập lại thì món vẫn giữ. Quầy luôn Chấp nhận (hoặc Thanh toán) rồi mới giao món, nên món tự hủy là món chưa giao. Đơn chuyển khoản tự hủy được ghi ở Nhật ký máy chủ ("Phiên kết thúc, tự hủy đơn chuyển khoản…") để dò khi khách báo đã chuyển tiền. Đổi máy không hủy: món đi theo khách sang máy mới.
 - Khách được tự hủy đơn tiền mặt khi quầy chưa nhận món nào; quầy thấy thông báo "MAY05 đã hủy đơn DV12." Quầy đã nhận thì khách không tự hủy được nữa.
 - Ghi chú của khách hiện ở dòng "Ghi chú: …" dưới đầu đơn, ở cột Ghi chú và trên hóa đơn dịch vụ. Ghi chú không sửa được sau khi gửi.
 
@@ -134,8 +146,14 @@ Thanh lệnh dưới phiếu áp cho các món đang tích ở cả hai nhóm: *
 >
 > Món quầy vừa thêm chỉ nằm trên màn hình cho tới khi bạn bấm **Chấp nhận**, **Thanh toán** hoặc **Cấn trừ**. Đóng hộp hay rời trang trước đó thì các món này mất.
 
-- Chỉ gọi món được cho máy đang có khách vãng lai (trả sau, trả trước) hoặc hội viên. Máy dùng Thẻ Combo, nhân viên, đăng nhập ADMIN hay máy trống không có mục Dịch vụ.
+- Chỉ gọi món được cho máy đang có khách vãng lai (trả sau, trả trước) hoặc hội viên. Máy dùng Thẻ Combo, nhân viên, đăng nhập ADMIN hay máy trống không gọi hộ được; máy Thẻ Combo chỉ có mục Dịch vụ khi khách combo đã gọi món, để quầy Thanh toán hoặc Hủy bỏ.
 - Máy trả trước đã hết giờ mà còn món chưa thu: máy về trống nhưng cột Tên người dùng vẫn ghi tên máy, menu chuột phải vẫn có **Dịch vụ** để thu nốt (không gọi thêm món được).
+
+### Món khách trước chưa trả
+
+Khi máy đang có khách, hộp Dịch vụ của máy (và trang Gọi dịch vụ) chỉ có món của chính khách đó. Món khách đang ngồi gọi mà quầy chưa chấp nhận thì tự hủy khi họ rời máy. Món đã chấp nhận mà khách trước chưa trả là khoản chưa thu: lúc nào cũng thu hoặc hủy được ở **Bán hàng › Thanh toán** và **Xem tất cả công nợ**. Khi máy không có khách (máy trống hoặc đã tắt), cột Tên người dùng vẫn ghi tên, và hộp Dịch vụ của máy hiện mục **Món khách trước chưa trả** với bảng **Món đã chấp nhận chưa thu** (có ngày, giờ gọi): tích món rồi bấm **Thanh toán** để thu ngay, hoặc **Hủy bỏ**.
+
+Hội viên đã rời máy mà còn nợ dịch vụ: mọi món nợ của tài khoản đó, kể cả món gọi ở máy khác, hiện ở mục Món khách trước chưa trả của máy hội viên ngồi sau cùng, khi máy chưa có khách nào khác ngồi vào. Muốn trừ vào tiền trong tài khoản thì dùng **Cấn trừ** ở hộp Trả nợ (mục [6.6](06-hoi-vien.md#66-cho-mượn-tiền-trả-nợ)); phí chuyển đến thì thu ở hộp Trả nợ hoặc Xem tất cả công nợ.
 
 ## 7.5 Khách không sử dụng máy
 
@@ -185,7 +203,7 @@ Không cấn trừ được (phần mềm báo "Không được phép cấn tr�
 
 ## 7.7 In hóa đơn dịch vụ
 
-Tích các món trên phiếu rồi bấm **In** để in **Hóa đơn dịch vụ**: số hóa đơn, người gọi (tên máy, hoặc tên hội viên), từng món với số lượng, đơn giá, thành tiền, người thu tiền, địa chỉ và điện thoại phòng máy. Các món cùng một đơn thì hóa đơn có thêm dòng "Đơn DV12" và dòng Ghi chú của khách, nên nhiều quán dùng bản in này làm phiếu chuyển cho người pha chế, nấu món.
+Tích các món trên phiếu rồi bấm **In** để in **Hóa đơn dịch vụ**: tên, địa chỉ, điện thoại phòng máy; **Máy** in đậm để người mang món tới đúng máy; tài khoản (khi món của một hội viên), giờ gọi, số hóa đơn (khi món đã chấp nhận), nhân viên in; từng món với số lượng × đơn giá và thành tiền; tổng cộng. Các món cùng một đơn thì hóa đơn có thêm dòng "Đơn DV12" và dòng Ghi chú của khách, nên nhiều quán dùng bản in này làm phiếu chuyển cho người pha chế, nấu món.
 
 - Máy in dùng cho Hóa đơn dịch vụ chọn ở **Cài đặt › Quầy › Máy in**, ô **Hóa đơn dịch vụ** (máy in A4 hoặc máy in nhiệt POS 58, POS 80). Chọn "Hộp in của Windows" thì mỗi lần in sẽ hiện hộp chọn máy in.
 - Nên in trước khi thu tiền, vì món đã thanh toán sẽ không còn trên phiếu.
@@ -216,7 +234,7 @@ Trang Nhập kho, Điều chỉnh có hai cột số lượng: **SL thực tế*
 
 ## 7.10 Nhập kho
 
-Mở **Quản lý › Dịch vụ, kho › Nhập kho**. Bên trái là các món có Quản lý tồn (Tên dịch vụ, SL dự kiến, SL thực tế, Đơn vị gốc; lọc theo nhóm).
+Mở **Quản lý › Dịch vụ, kho › Nhập kho**. Bên trái là các món có Quản lý tồn (Tên dịch vụ, SL dự kiến, SL thực tế, Đơn vị gốc); gõ vào ô **Tìm dịch vụ** hoặc lọc theo nhóm để tìm nhanh.
 
 1. Chọn món ở danh sách bên trái.
 2. Ở khối **Thông tin nhập kho** nhập **Số lượng nhập**, chọn **Đơn vị nhập** (đơn vị gốc hoặc đơn vị quy đổi đã đặt; chưa có thì bấm **Đơn vị quy đổi** để thêm), nhập **Giá nhập** theo đơn vị nhập (phải lớn hơn 0).

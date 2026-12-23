@@ -128,11 +128,11 @@ Nếu màn hình quầy bị tắt ngang (do lỗi, hoặc bị đóng bằng Ta
 
 <table>
 <tr><th>Tab</th><th>Gồm</th><th>Xem</th></tr>
-<tr><td>Máy trạm</td><td>Thanh lệnh (các nút theo máy đang chọn, nút ⋯ Thao tác khác, Mở máy trạm, Hiển thị: Chi tiết / Biểu tượng / sơ đồ phòng máy, ô tìm máy, người dùng); lưới máy; bên phải là danh sách phụ: Tin nhắn, Danh sách dịch vụ chờ, Yêu cầu nạp tiền, Danh sách máy chờ tính tiền, Máy trạm còn nợ (thu gọn được).</td><td>chương 5, 9</td></tr>
+<tr><td>Máy trạm</td><td>Thanh lệnh (ô tìm máy, người dùng, các nút theo máy đang chọn, nút ⋯ Thao tác khác, Mở máy trạm, Hiển thị: Chi tiết / Biểu tượng / sơ đồ phòng máy); lưới máy; bên phải là danh sách phụ: Tin nhắn, Danh sách dịch vụ chờ, Yêu cầu nạp tiền, Danh sách máy chờ tính tiền, Máy trạm còn nợ (thu gọn được).</td><td>chương 5, 9</td></tr>
 <tr><td>Hội viên</td><td>Danh sách hội viên: thêm, sửa, nạp, tặng, chuyển, cho mượn tiền.</td><td>chương 6</td></tr>
 <tr><td>Bán hàng</td><td>Bán thẻ Combo · Gọi dịch vụ · Phục vụ · Thanh toán · Bán thẻ nạp tiền.</td><td>chương 7, 8</td></tr>
 <tr><td>Quản lý</td><td><b>Dịch vụ, kho</b>: Quản lý mặt hàng, Nhập kho, Điều chỉnh, Chốt kho. <b>Thẻ</b>: Thẻ Combo đã bán, Thẻ nạp tiền, Tạo hội viên tự động, In thẻ tài khoản tự động. <b>Giá</b>: Nhóm máy, Nhóm người dùng. <b>Khống chế</b>: Quản lý ứng dụng, Khống chế Website, Khống chế thời gian. <b>Người dùng</b>: Nhân viên, Phân quyền nhân viên, Quản lý thông tin khách vãng lai.</td><td>chương 4, 6, 7, 8, 10</td></tr>
-<tr><td>Tra cứu</td><td><b>Nhật ký</b>: Giao dịch, Hệ thống, Website, Chặn, Máy chủ. <b>Báo cáo</b>: Doanh thu, Sử dụng máy, Tặng, Hội viên, Công nợ, Kho.</td><td>chương 11</td></tr>
+<tr><td>Tra cứu</td><td><b>Nhật ký</b>: Giao dịch, Hệ thống, Dòng thời gian, Website, Chặn, Máy chủ. <b>Báo cáo</b>: Doanh thu, Sử dụng máy, Tặng, Hội viên, Công nợ, Kho.</td><td>chương 11</td></tr>
 <tr><td>Cài đặt</td><td><b>Máy trạm</b>: Hẹn giờ, Chức năng hệ thống máy trạm, Các tiện ích điều khiển máy trạm, Thiết lập thông tin quảng cáo, Hình nền màn hình khóa, Đổi mật khẩu ADMIN cho các máy trạm. <b>Tính tiền</b>: Giá và làm tròn, Chuyển khoản. <b>Quầy</b>: Hiển thị quầy, Điều chỉnh màu, Thông tin phòng máy, Máy in. <b>Dữ liệu</b>: Sao lưu và khôi phục, Làm gọn dữ liệu.</td><td>chương 4, 9, 12</td></tr>
 </table>
 
@@ -148,7 +148,7 @@ Trong tài liệu này, đường dẫn tới một mục được viết dạng
 <tr><th>Mục</th><th>Đếm gì</th></tr>
 <tr><td>Số thành viên</td><td>Số hội viên (không tính nhân viên, không tính tài khoản đã xóa).</td></tr>
 <tr><td>Số máy trạm</td><td>Số máy đang có trên lưới.</td></tr>
-<tr><td>Đang sử dụng</td><td>Máy có phiên, kể cả máy khách tạm khóa và máy đăng nhập quyền ADMIN.</td></tr>
+<tr><td>Đang sử dụng</td><td>Máy ở tình trạng Đang sử dụng, kể cả máy khách tạm khóa và máy đăng nhập quyền ADMIN.</td></tr>
 <tr><td>Sẵn sàng</td><td>Máy bật, chưa có ai dùng.</td></tr>
 <tr><td>Mất kết nối</td><td>Máy mất liên lạc (không tính máy Đã tắt máy, Không phản hồi).</td></tr>
 <tr><td>Đã tắt máy</td><td>Máy đã tắt.</td></tr>
@@ -207,6 +207,8 @@ Tab Máy trạm và các trang danh sách có bảng phím tắt riêng; bấm <
 <tr><td><kbd>Shift</kbd>+<kbd>F10</kbd> hoặc phím Menu</td><td>Mở menu thao tác của dòng đang chọn</td></tr>
 <tr><td><kbd>Esc</kbd></td><td>Đóng menu; bỏ chọn</td></tr>
 </table>
+
+Bảng nào cũng đổi được bề rộng cột: đưa chuột vào mép phải của tiêu đề cột tới khi hiện vạch xanh rồi kéo. Nhấp đúp vào vạch thì cột vừa với chữ dài nhất đang hiện. Quầy nhớ bề rộng đã kéo của từng bảng; muốn trở lại như ban đầu, bấm chuột phải vào hàng tiêu đề, chọn **Bề rộng cột mặc định**. Bảng của báo cáo tự vừa nội dung nên không kéo.
 
 ### Hộp thoại
 

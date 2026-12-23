@@ -6,7 +6,7 @@
 
 Kiểm lần lượt:
 
-1. **Máy có bị ẩn không.** Bấm chuột phải vào vùng trống của lưới: nếu mục **Ẩn các máy mất kết nối** đang có dấu tích, bấm lại để hiện hết. Mỗi lần mở, quầy tự ẩn các máy mất kết nối không có khách. Kiểm cả ô tìm trên thanh lệnh: đang có chữ thì lưới chỉ hiện máy khớp.
+1. **Máy có bị ẩn không.** Bấm chuột phải vào vùng trống của lưới: nếu có mục **Hiện lại N máy đã ẩn**, bấm để hiện hết. Mỗi lần mở, quầy tự ẩn các máy mất kết nối không có khách. Kiểm cả ô tìm trên thanh lệnh: đang có chữ thì lưới chỉ hiện máy khớp.
 2. **Máy trạm có màn hình khóa không.** Nếu không có, phần mềm máy trạm chưa được cài, hoặc đã bị Ngưng hoạt động hay Thoát. Cài lại (mục [2.3](02-cai-dat.md#23-cài-máy-trạm)) hoặc chạy **KzoneBillingClient.exe** trong thư mục cài máy trạm.
 3. **Địa chỉ máy chủ trên máy trạm có đúng không.** Nếu đăng nhập mà màn hình khóa báo "Máy chủ không hoạt động!" thì máy trạm không nối được tới máy chủ. Đăng nhập người quản lý máy trạm (kzone / kzone nếu chưa đổi), bấm **Cài đặt**, xem ô **Địa chỉ IP của Server**, sửa rồi bấm **Thay đổi**.
 4. **Hai máy có thông mạng không.** Trên máy trạm mở Command Prompt, gõ **ping** *IP máy chủ*. Không trả lời thì kiểm dây mạng, switch, IP của hai máy (cùng dải, vd 192.168.1.x).
@@ -36,7 +36,7 @@ Máy trạm không nối được dịch vụ nền trên máy chủ: máy chủ
 - Khoảng thời gian máy tắt không tính tiền với mọi loại khách.
 - **Khách vãng lai** (trả sau, trả trước): phiên được giữ. Máy bật lại thì tự đăng nhập lại và tính tiếp, nếu bật ô "Tự động đăng nhập lại các máy trạm đang đăng nhập khách vãng lai bị khởi động lại." ở Cài đặt › Máy trạm › Các tiện ích điều khiển máy trạm (mặc định bật). Tắt ô này thì máy chờ nhân viên bấm **Đăng nhập lại** trên máy đó (tránh khách lợi dụng khởi động lại máy). Ví dụ chơi 2 phút 10 giây, máy tắt 8 phút 15 giây, chơi thêm 1 phút 13 giây: tính 3 phút.
 - **Hội viên, Thẻ Combo**: khi máy bật lại, phiên kết thúc ở lần liên lạc cuối, trừ tiền tới đó; hội viên đăng nhập lại là phiên mới.
-- **Máy không bật lại được** (hỏng): khách vãng lai trả sau thu bằng **Tính tiền** trên dòng máy, trả trước bằng **Xem hóa đơn và thanh toán**; thời gian tính tới lần liên lạc cuối dù bạn thu muộn. Phiên hội viên giữ tới khi nhân viên Khóa máy trạm hoặc hội viên đăng nhập máy khác.
+- **Máy không bật lại được** (hỏng): khách vãng lai trả sau thu bằng **Tính tiền** trên dòng máy, trả trước bằng **Xem hóa đơn và thanh toán**, hoặc **Khóa máy trạm** khi không trả lại tiền; thời gian tính tới lần liên lạc cuối dù bạn thu muộn. Phiên hội viên giữ tới khi nhân viên Khóa máy trạm hoặc hội viên đăng nhập máy khác.
 
 ## 14.2 Mất điện, máy chủ tắt
 
@@ -102,7 +102,7 @@ Không. Quầy chỉ báo "Tên đăng nhập hoặc mật khẩu sai." mỗi l�
 
 ### Nhân viên thấy mục bị mờ, hoặc báo "Bạn không có quyền thực hiện chức năng này."?
 
-Tài khoản đó chưa được cấp quyền. Người Quản Lý cấp ở Quản lý › Người dùng › Phân quyền nhân viên (mục [4.8](04-thiet-lap-ban-dau-lam-mot-lan.md#48-nhân-viên-và-phân-quyền)). Một số mục chỉ Người Quản Lý dùng được, không cấp cho nhân viên: sao lưu và khôi phục, làm gọn dữ liệu, Nhật ký máy chủ, Phân quyền nhân viên, Thẻ nạp tiền, giá tiền thấp nhất, chuyển khoản, hình nền màn hình khóa… Ở menu chuột phải của máy trạm, một số mục thiếu quyền bị ẩn hẳn thay vì mờ (vd Ghi giờ Miễn phí, Đăng nhập quyền ADMIN, Chuyển nhóm máy).
+Tài khoản đó chưa được cấp quyền. Người Quản Lý cấp ở Quản lý › Người dùng › Phân quyền nhân viên (mục [4.8](04-thiet-lap-ban-dau-lam-mot-lan.md#48-nhân-viên-và-phân-quyền)). Một số mục chỉ Người Quản Lý dùng được, không cấp cho nhân viên: sao lưu và khôi phục, làm gọn dữ liệu, Nhật ký máy chủ, Phân quyền nhân viên, Thẻ nạp tiền, giá tiền thấp nhất, hình nền màn hình khóa… Ở menu chuột phải của máy trạm, một số mục thiếu quyền bị ẩn hẳn thay vì mờ (vd Ghi giờ Miễn phí, Đăng nhập quyền ADMIN, Chuyển nhóm máy).
 
 ## 14.5 Cài đặt lại, chuyển máy chủ
 

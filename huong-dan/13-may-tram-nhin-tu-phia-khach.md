@@ -114,7 +114,7 @@ Câu báo khi đổi mật khẩu: "Mật khẩu cũ nhập không đúng.", "M�
 
 ## 13.6 Gọi dịch vụ
 
-Nút **Dịch vụ** mở hộp **Gọi dịch vụ** (hội viên và khách vãng lai).
+Nút **Dịch vụ** mở hộp **Gọi dịch vụ** (hội viên, khách vãng lai và khách Thẻ Combo). Quán bật ô "Tự mở hộp Gọi dịch vụ khi khách bắt đầu sử dụng máy." (mục [9.8](09-dieu-khien-may-tram.md#98-mật-khẩu-admin-máy-trạm-tiện-ích-quảng-cáo-hình-nền-khóa)) thì hộp tự mở một lần khi khách vào máy, sau hộp nhắc Mật khẩu yếu và hộp Thông tin phòng máy nếu có.
 
 <p align="center"><img src="anh/h13-03.png" alt="Khách gọi dịch vụ"><br><sub>Hình 13.3 Khách gọi dịch vụ</sub></p>
 

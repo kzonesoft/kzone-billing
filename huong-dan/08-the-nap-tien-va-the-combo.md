@@ -52,7 +52,8 @@ Bấm **In thẻ**, **Chọn tập tin…** (tập tin đã lưu lúc tạo), nh
 
 <p align="center"><img src="anh/h8-02.png" alt="Danh sách thẻ nạp tiền"><br><sub>Hình 8.2 Danh sách thẻ nạp tiền</sub></p>
 
-- Lọc: **Ngày** (Tất cả, Tạo thẻ, Nạp thẻ, Hết hạn) cùng Từ – Đến; **Tình trạng** (Tất cả, Chưa nạp, Đã bán, Đã nạp, Khóa); **ID**. Bấm **Xem**.
+- Tìm một thẻ: gõ số vào ô **ID** ở đầu hàng, danh sách lọc ngay khi gõ; xóa ô để hiện lại mọi thẻ.
+- Lọc: **Ngày** (Tất cả, Tạo thẻ, Nạp thẻ, Hết hạn) cùng Từ – Đến; **Tình trạng** (Tất cả, Chưa nạp, Đã bán, Đã nạp, Khóa). Bấm **Xem**.
 - Cột: ID, Mã thẻ, Mệnh giá, Ngày tạo, Giờ tạo, Hạn sử dụng, Tình trạng, Ngày nạp, Giờ nạp, Người nạp (hội viên đã nạp), Ghi chú.
 - **Xóa toàn bộ**: xóa các thẻ đã nạp và thẻ chưa nạp đã hết hạn trong danh sách đang xem. Thẻ chưa nạp còn hạn (kể cả đã bán) vẫn được giữ. Doanh thu bán thẻ, giao dịch nạp thẻ cũ không đổi.
 
@@ -236,7 +237,8 @@ Khách gõ Tài khoản và Mật khẩu trên phiếu vào hộp Đăng nhập 
 - **Hết khung giờ** (ví dụ 7:00 sáng) thì máy tự khóa như khách trả trước hết giờ. Thẻ còn thời hạn thì tối hôm sau đăng nhập lại được. Vì vậy thẻ 22 – 7 ba ngày chơi tối đa 9 giờ mỗi đêm.
 - Khách đăng xuất rồi đăng nhập lại bao nhiêu lần cũng được, miễn còn đủ các điều kiện trên. Một thẻ không đăng nhập cùng lúc ở hai máy.
 - Đổi máy cho khách dùng combo làm như với hội viên (mục [5.6](05-van-hanh-may-tram-hang-ngay.md#56-đổi-máy-chuyển-nhóm-chuyển-phí)).
-- Bảng điều khiển của khách combo ghi loại "Thẻ Combo", không có ô tiền giờ, không có nút Gọi dịch vụ, Khách hàng, Nạp tiền; nút Đăng xuất dùng được.
+- Bảng điều khiển của khách combo ghi loại "Thẻ Combo", không có ô tiền giờ, không có nút Khách hàng, Nạp tiền. Bảng lệnh xếp hai cột cố định: cột trái Giao tiếp, Dịch vụ, Tiện ích (và Nạp tiền khi có), cột phải Khách hàng, Chính sách giá, Giới thiệu; loại phiên thiếu nút nào thì cột đó ngắn lại, nên nút Dịch vụ vẫn ở đúng hàng hai bên trái như phiên hội viên. Nút Đăng xuất dùng được.
+- Khách combo **gọi dịch vụ được** từ máy trạm, nhưng quầy chỉ **Thanh toán** (thu luôn khi mang món ra) hoặc **Hủy bỏ** cả đơn: mỗi đơn hiện thành một khối riêng (nhãn Tiền mặt hay Chuyển khoản) có nút Hủy bỏ, Thanh toán (và In ở hộp Dịch vụ, trang Gọi dịch vụ; trang Phục vụ không có In); không Chấp nhận, Cấn trừ, không gọi hộ cho máy combo. Món của khách combo không bao giờ thành nợ.
 
 ## 8.12 Doanh thu và đối soát thẻ
 

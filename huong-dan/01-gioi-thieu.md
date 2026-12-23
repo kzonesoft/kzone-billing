@@ -58,7 +58,7 @@ Quán có **một máy chủ** (thường chính là máy quầy, nơi thu ngân
 <tr><td>Số tiền máy tính, số tiền thực thu</td><td>Số tiền máy tính là số phần mềm tính ra. Số tiền thực thu là số thu thật của khách, đã làm tròn; người có quyền thì sửa được.</td></tr>
 <tr><td>Phí chuyển đến</td><td>Tiền của máy khác chuyển sang máy này để thu một lần (vd nhóm bạn trả chung).</td></tr>
 <tr><td>Danh sách máy chờ tính tiền</td><td>Các phiên đã <b>Ngưng sử dụng</b>: phiên thôi tính giờ và chờ thu tiền sau, còn máy được trả lại cho khách khác.</td></tr>
-<tr><td>Máy trạm còn nợ</td><td>Máy khách vãng lai bị tắt hoặc mất liên lạc khi khách chưa trả tiền. Các máy này nằm ở một danh sách riêng để thu sau.</td></tr>
+<tr><td>Máy trạm còn nợ</td><td>Phiên khách vãng lai đã rời máy mà chưa trả tiền, vì khách khác đã đăng nhập vào máy đó. Máy tắt mà phiên còn ở máy thì thu ngay trên dòng máy.</td></tr>
 <tr><td>Người trực</td><td>Người đang đăng nhập màn hình quầy. Mọi khoản thu ghi tên người này.</td></tr>
 </table>
 

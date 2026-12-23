@@ -52,6 +52,7 @@ Chữ ở cột Tình trạng mặc định là tiếng Việt; muốn dùng ch�
 Máy Sẵn sàng hay Mất kết nối mà còn phiên khách vãng lai chưa thu tiền (**còn nợ**) được tô màu xanh lá riêng kèm biểu tượng còn nợ. Ngoài ô Tình trạng, lưới còn tô:
 
 - **Ô Tên người dùng**: tím khi khách đang gọi món chưa được nhận (Gọi dịch vụ, có biểu tượng chuông), xanh ngọc khi có món đã nhận chưa thu tiền (Nợ dịch vụ), cam khi có phí chuyển từ máy khác chưa thu (Chuyển thanh toán). Hội viên chưa đủ 18 tuổi (theo ngày sinh trong tài khoản) có dấu "&lt;18".
+- **Hội viên đã rời máy mà còn nợ**: hội viên kết thúc phiên (đăng xuất, hết tiền, quầy khóa máy, máy tắt…) khi còn món dịch vụ hay phí chuyển đến chưa thu thì máy họ ngồi sau cùng vẫn ghi tên đăng nhập của họ ở ô Tên người dùng và tô màu Nợ dịch vụ hoặc Chuyển thanh toán, để quầy không quên thu. Dấu này mất khi nợ đã thu hay hủy hết, hoặc khi hội viên đăng nhập lại (nợ được tô ở máy họ đang ngồi). Nếu có khách khác ngồi vào máy đó, dòng máy theo khách mới; nợ cũ vẫn thu ở hộp Dịch vụ của máy (mục [7.4](07-ban-hang-dich-vu-va-kho.md#74-gọi-dịch-vụ-hộ-khách)) hay hộp Trả nợ (mục [6.6](06-hoi-vien.md#66-cho-mượn-tiền-trả-nợ)). Khi khách mới dùng xong rời máy, lưới hiện theo khách mới đó: nợ của hội viên trước thôi hiện trên lưới, chỉ còn thu ở hộp Trả nợ hay Xem tất cả công nợ.
 - **Cột Đã dùng, Còn lại**: màu riêng (mặc định nền hồng chữ đỏ cho Đã dùng, nền xanh nhạt chữ xanh dương cho Còn lại).
 
 Tên máy giữ màu thường cả khi máy mất liên lạc; ô Tình trạng và câu ở cột Ghi chú cho biết máy đang thế nào.
@@ -60,11 +61,12 @@ Tên máy giữ màu thường cả khi máy mất liên lạc; ô Tình trạng
 
 - Bấm một máy để chọn; <kbd>Ctrl</kbd> + bấm để thêm hoặc bỏ một máy; <kbd>Shift</kbd> + bấm để chọn một dải; <kbd>Ctrl</kbd> <kbd>A</kbd> chọn mọi máy đang hiện.
 - Gõ vào ô **Tìm máy, người dùng** (<kbd>Ctrl</kbd> <kbd>F</kbd>) để lọc; <kbd>Enter</kbd> chọn máy đầu tiên, <kbd>Esc</kbd> xóa ô tìm.
+- Chọn đúng một máy hội viên đang chơi rồi nhấn <kbd>Ctrl</kbd> <kbd>C</kbd> để chép tên đăng nhập của hội viên, quầy báo "Đã sao chép tên hội viên …"; dán tên đó vào ô tìm ở trang Hội viên hay hộp nạp tiền cho nhanh. Máy không có phiên hội viên hoặc đang chọn nhiều máy thì phím này không làm gì; đang gõ trong ô nhập hay đang bôi đen chữ thì <kbd>Ctrl</kbd> <kbd>C</kbd> chép chữ như bình thường.
 - Bấm vùng trống của lưới hoặc thanh lệnh (hay <kbd>Esc</kbd>) để bỏ chọn.
 
 ### Thanh lệnh
 
-Các nút thường dùng đứng cố định theo thứ tự, chỉ sáng khi hợp với máy đang chọn: **Đăng nhập (trả tiền trước)**, **Ghi giờ Tính phí**, **Dịch vụ**, **Đổi máy trạm**, **Đăng nhập (trả tiền sau)**, **Tính tiền** (với máy trả trước nút này thành **Xem hóa đơn và thanh toán**), rồi nút **⋯ Thao tác khác** mở menu đầy đủ. Bên phải có **Mở máy trạm** (mục [9.1](09-dieu-khien-may-tram.md#91-mở-máy-tắt-máy-khởi-động-lại)), **Hiển thị** và ô tìm. Nút thiếu quyền không hiện.
+Đầu hàng là ô tìm; sau nó các nút thường dùng đứng cố định theo thứ tự, chỉ sáng khi hợp với máy đang chọn: **Đăng nhập (trả tiền trước)**, **Ghi giờ Tính phí**, **Dịch vụ**, **Đổi máy trạm**, **Đăng nhập (trả tiền sau)**, **Tính tiền** (với máy trả trước nút này thành **Xem hóa đơn và thanh toán**), rồi nút **⋯ Thao tác khác** mở menu đầy đủ. Bên phải có **Mở máy trạm** (mục [9.1](09-dieu-khien-may-tram.md#91-mở-máy-tắt-máy-khởi-động-lại)) và **Hiển thị**. Nút thiếu quyền không hiện.
 
 ### Nhấp đúp, phím tắt
 
@@ -72,11 +74,11 @@ Nhấp đúp một máy (hoặc chọn rồi bấm <kbd>Enter</kbd>) làm việc
 
 <table>
 <tr><th>Máy</th><th>Nhấp đúp làm</th></tr>
-<tr><td>Sẵn sàng</td><td>Đăng nhập (trả tiền sau)</td></tr>
+<tr><td>Sẵn sàng, không còn nợ</td><td>Đăng nhập (trả tiền sau)</td></tr>
 <tr><td>Khách vãng lai trả sau</td><td>Tính tiền (chọn nhiều máy thì tính gom)</td></tr>
 <tr><td>Khách vãng lai trả trước</td><td>Xem hóa đơn và thanh toán</td></tr>
 <tr><td>Hội viên</td><td>Ghi giờ Tính phí (nạp thêm tiền)</td></tr>
-<tr><td>Máy khác (Thẻ Combo, ADMIN, mất kết nối…)</td><td>Không làm gì</td></tr>
+<tr><td>Máy khác (Thẻ Combo, ADMIN, mất kết nối, Sẵn sàng còn nợ…)</td><td>Không làm gì</td></tr>
 </table>
 
 <table>
@@ -113,14 +115,14 @@ Bấm chuột phải lên một máy (hoặc lên một máy trong số các má
 <tr><td>Tra cứu</td><td>Hiển thị máy trạm › Nhật ký website máy trạm, Nhật ký chặn</td><td>Chương 11</td></tr>
 </table>
 
-Máy đang mất liên lạc chỉ còn các mục làm được mà không cần máy trả lời: mục kết thúc phiên theo loại khách (Tính tiền, Xem hóa đơn và thanh toán, Khóa máy trạm), Dịch vụ, Đổi máy trạm, Chuyển nhóm máy, Ghi chú. Máy chờ đăng nhập lại có thêm Đăng nhập lại.
+Máy đang mất liên lạc chỉ còn các mục làm được mà không cần máy trả lời: mục kết thúc phiên theo loại khách (Tính tiền, Xem hóa đơn và thanh toán, Khóa máy trạm), Dịch vụ, Đổi máy trạm, Chuyển nhóm máy, Ghi chú. Máy khách vãng lai đã tắt, kể cả do quầy bấm Tắt máy hay hẹn giờ tắt, vẫn thu ngay trên dòng máy như khi khách tự tắt. Máy đã bật lại, đứng ở màn hình khóa (ô Tình trạng Sẵn sàng tô màu còn nợ) có thêm Đăng nhập lại và đăng nhập khách mới.
 
-Bấm chuột phải vào **vùng trống** của lưới có: **Hiển thị nhật ký website** (mở Nhật ký website của mọi máy), **Ẩn các máy mất kết nối**, **Mở máy trạm**.
+Bấm chuột phải vào **vùng trống** của lưới có ba nhóm: **Mở máy trạm**; **Ẩn các máy mất kết nối**, **Hiện lại N máy đã ẩn**; **Dòng thời gian**, **Nhật ký website**, **Nhật ký chặn** (mở mục đó của trang Tra cứu, mọi máy).
 
 > [!NOTE]
 > **Ẩn các máy mất kết nối**
 >
-> Mỗi lần mở quầy, các máy mất kết nối không có phiên được tự động ẩn (mục có dấu tích). Bấm lại để hiện chúng. Máy có phiên, máy còn món chưa thu hay phí chuyển đến chưa thu không bao giờ bị ẩn. Mục này cũng có trong menu Hiển thị.
+> Mỗi lần mở quầy, các máy mất kết nối không có phiên được tự động ẩn. Máy tắt sau đó vẫn hiện: bấm **Ẩn các máy mất kết nối** để ẩn tiếp, các máy đã ẩn vẫn ẩn. Muốn xem lại, bấm **Hiện lại N máy đã ẩn** (N là số máy đang ẩn). Máy đã tắt mà còn phiên ADMIN hay người quản lý máy trạm (tên mặc định KZONE), không tính tiền, cũng được ẩn; máy bật lại thì hiện lại. Máy có phiên khác, máy còn món chưa thu, đơn gọi món còn chờ hay phí chuyển đến chưa thu, máy **Không phản hồi** (còn trên mạng mà không liên lạc với quầy) không bao giờ bị ẩn. Hai mục này cũng có trong menu Hiển thị.
 
 ### Danh sách phụ
 
@@ -132,7 +134,7 @@ Cột bên phải lưới gồm các danh sách dưới đây. Bấm một dòng
 <tr><td>Danh sách dịch vụ chờ</td><td>Máy có món khách gọi chưa được nhận; quầy có tiếng chuông khi khách gọi.</td><td>Mở hộp Dịch vụ của máy (mục 7.4)</td><td>—</td></tr>
 <tr><td>Yêu cầu nạp tiền</td><td>Hội viên gửi yêu cầu nạp tiền từ máy trạm.</td><td>Mở hộp Nạp tiền (mục 5.9)</td><td>Nạp tiền, Từ chối</td></tr>
 <tr><td>Danh sách máy chờ tính tiền</td><td>Phiên đã Ngưng sử dụng, chờ thu: tên máy, tổng tiền; chọn dòng để xem Bắt đầu, Kết thúc, Thời gian, các khoản phí.</td><td>Thanh toán (mở hộp Tính tiền)</td><td>Thanh Toán, Xem chi tiết và thanh toán, Chuyển tiền, Sử dụng tiếp</td></tr>
-<tr><td>Máy trạm còn nợ</td><td>Máy khách vãng lai (trả sau hay trả trước) đã rời máy mà chưa thu tiền (mục 5.10).</td><td>Thu tiền</td><td>Thu tiền, Đăng nhập lại</td></tr>
+<tr><td>Máy trạm còn nợ</td><td>Phiên khách vãng lai (trả sau hay trả trước) đã rời máy vì khách khác vào máy đó mà chưa thu tiền (mục 5.10).</td><td>Thu tiền</td><td>Thu tiền</td></tr>
 </table>
 
 ## 5.2 Khách vãng lai trả tiền sau
@@ -189,7 +191,7 @@ Khách vãng lai trả tiền trước mua một số giờ; hết giờ máy t�
 
 1. Chọn một máy Sẵn sàng, bấm **Đăng nhập (trả tiền trước)**.
 2. Hộp **Khách vãng lai đăng nhập trả tiền trước**: chọn ở ô **Chọn loại đăng nhập** (nhóm khách vãng lai kèm giá, vd "Khách vãng lai (3000)").
-3. Nhập **Thời gian** hoặc **Số tiền**, ô kia tự quy đổi (ở 3.000 đ/giờ: 6.000 đ = 02:00; 2.000 đ = 00:40). Có thể bấm các nút mệnh giá cộng nhanh **+5.000** … **+500.000** bên phải: mỗi lần bấm cộng thêm vào số đang có; **Xóa** đưa về 0.
+3. Nhập **Thời gian** hoặc **Số tiền**, ô kia tự quy đổi (ở 3.000 đ/giờ: 6.000 đ = 02:00; 2.000 đ = 00:40). Có thể bấm các nút mệnh giá cộng nhanh bên phải (mặc định **+5.000** … **+500.000**, đổi được ở mục [4.6](04-thiet-lap-ban-dau-lam-mot-lan.md#46-giá-thấp-nhất-làm-tròn-trần-một-lần-nhập-mệnh-giá-cộng-nhanh)): mỗi lần bấm cộng thêm vào số đang có; **Xóa** đưa về 0.
 4. Chọn Hình thức (Tiền mặt, Chuyển khoản như mục [5.2](#52-khách-vãng-lai-trả-tiền-sau)), bấm **Đồng ý**. Quầy hỏi in hóa đơn nếu đã chọn máy in.
 
 <p align="center"><img src="anh/h5-05.png" alt="Đăng nhập trả tiền trước"><br><sub>Hình 5.5 Đăng nhập trả tiền trước</sub></p>
@@ -305,13 +307,13 @@ Dùng khi nhiều khách trả sau cùng ra quầy một lúc: dừng tính gi�
 
 ### Đăng nhập lại
 
-Máy khách vãng lai (trả sau hay trả trước) bị tắt ngang rồi bật lại thường tự đăng nhập lại và chạy tiếp phiên cũ. Nếu Người Quản Lý đã tắt tùy chọn tự đăng nhập lại (mục [9.8](09-dieu-khien-may-tram.md#98-mật-khẩu-admin-máy-trạm-tiện-ích-quảng-cáo-hình-nền-khóa)), máy bật lại ở trạng thái Mất kết nối và chờ quầy:
+Máy khách vãng lai (trả sau hay trả trước) bị tắt ngang rồi bật lại thường tự đăng nhập lại và chạy tiếp phiên cũ. Nếu Người Quản Lý đã tắt tùy chọn tự đăng nhập lại (mục [9.8](09-dieu-khien-may-tram.md#98-mật-khẩu-admin-máy-trạm-tiện-ích-quảng-cáo-hình-nền-khóa)), máy bật lại đứng ở màn hình khóa, ô Tình trạng Sẵn sàng tô màu còn nợ, và chờ quầy:
 
 1. Hỏi đúng khách cũ đã ngồi vào lại.
-2. Chọn máy › **Đăng nhập lại** (hoặc chuột phải dòng máy ở **Máy trạm còn nợ** › Đăng nhập lại), bấm **Đăng nhập lại** ở câu hỏi.
+2. Chọn máy › **Đăng nhập lại**, bấm **Đăng nhập lại** ở câu hỏi. Mục chỉ bật khi máy đã bật lại xong, phần mềm máy trạm đang chạy.
 3. Phiên chạy tiếp từ thời gian lúc xảy ra sự cố; khoảng máy tắt không tính.
 
-Nếu khách cũ đã về, thu tiền bằng **Thu tiền** ở Máy trạm còn nợ (mục [5.10](#510-máy-tắt-mất-liên-lạc-khi-đang-có-phiên)). Nếu đã có khách khác đăng nhập vào máy đó thì không dùng Đăng nhập lại được nữa.
+Nếu khách cũ đã về, thu tiền ngay trên dòng máy bằng **Tính tiền** (trả sau) hoặc **Xem hóa đơn và thanh toán** (trả trước), hoặc đăng nhập khách mới vào máy: phiên cũ chuyển sang Máy trạm còn nợ (mục [5.10](#510-máy-tắt-mất-liên-lạc-khi-đang-có-phiên)). Nếu đã có khách khác đăng nhập vào máy đó thì không dùng Đăng nhập lại được nữa.
 
 ## 5.8 Thông tin khách vãng lai
 
@@ -352,7 +354,7 @@ Thời gian của mọi phiên do máy chủ giữ, nên máy trạm tắt ngang
 
 - Máy không liên lạc 15 giây: **Cảnh báo**; 60 giây hoặc kết nối bị đóng: **Mất kết nối**. Cột Đã dùng, Số tiền dừng ở lần cuối quầy nghe được máy.
 - Máy báo tắt Windows, hoặc quầy dò thấy máy đã tắt: **Đã tắt máy**.
-- Máy còn trên mạng mà phần mềm máy trạm không trả lời: **Không phản hồi**, Ghi chú "Phần mềm máy trạm không phản hồi từ hh:mm, máy vẫn còn trên mạng".
+- Máy còn trên mạng mà phần mềm máy trạm không trả lời: **Không phản hồi**, Ghi chú "Phần mềm máy trạm không phản hồi từ hh:mm, máy vẫn còn trên mạng". Máy đang có phiên thì quầy phát âm báo và hiện **dải cảnh báo** dưới hàng tab, ví dụ "MAY05 không phản hồi từ 10:05, máy vẫn đang bật. Hãy tới kiểm tra máy." Lúc này giờ chơi không được tính tiếp, có thể khách đã tắt phần mềm máy trạm. Dải tự mất khi máy nối lại, tắt hẳn hoặc đã tính tiền; bấm nút đóng ở cuối dải để ẩn.
 - Sau 2 phút, cột Ghi chú ghi rõ: "Mất liên lạc từ hh:mm, chưa rõ máy tắt hay mất mạng" hoặc "Máy trạm đã đóng kết nối từ hh:mm".
 
 ### Tiền được tính ra sao
@@ -361,14 +363,14 @@ Thời gian của mọi phiên do máy chủ giữ, nên máy trạm tắt ngang
 <tr><th>Tình huống</th><th>Khách vãng lai (trả sau, trả trước)</th><th>Hội viên, Thẻ Combo</th></tr>
 <tr><td>Mất mạng ngắn, máy vẫn chạy rồi nối lại</td><td colspan="2">Phiên giữ nguyên, khoảng mất liên lạc vẫn tính (khách vẫn chơi). Ví dụ dùng thật 10 phút, trong đó mất mạng 5 phút 22 giây: tính 10 phút.</td></tr>
 <tr><td>Máy tắt ngang rồi bật lại</td><td>Phiên giữ; khoảng máy tắt không tính. Máy tự đăng nhập lại và chạy tiếp (hoặc chờ quầy Đăng nhập lại, mục 5.7). Ví dụ dùng 2 phút 10 giây, tắt 8 phút 15 giây, dùng thêm 1 phút 13 giây: tính 3 phút. Trả trước không mất thời gian còn lại.</td><td>Phiên kết thúc ở lần cuối quầy nghe được máy, trừ như Đăng xuất; khách đăng nhập lại là phiên mới. Ví dụ dùng 2 phút 12 giây rồi tắt: trừ 3 phút.</td></tr>
-<tr><td>Máy tắt hẳn, khách bỏ về</td><td>Thu trên dòng máy: Tính tiền (trả sau) hoặc Xem hóa đơn và thanh toán (trả trước). Thời gian tính tới lần cuối quầy nghe được máy, dù thu muộn.</td><td>Giữ phiên tới khi quầy Khóa máy trạm hoặc khách đăng nhập máy khác; tính tới lần cuối nghe được máy.</td></tr>
+<tr><td>Máy tắt hẳn, khách bỏ về</td><td>Thu trên dòng máy: Tính tiền (trả sau) hoặc Xem hóa đơn và thanh toán (trả trước). Khách trả trước về hẳn, không trả lại tiền thì <b>Khóa máy trạm</b> ngay cả khi máy đang tắt, để người sau bật máy không dùng tiếp giờ dư. Thời gian tính tới lần cuối quầy nghe được máy, dù thu muộn.</td><td>Giữ phiên tới khi quầy Khóa máy trạm hoặc khách đăng nhập máy khác; tính tới lần cuối nghe được máy.</td></tr>
 </table>
 
 Khi mở hộp Tính tiền của máy đang mất liên lạc, ô Ghi chú tự điền câu có giờ, như "Máy tắt lúc 21:15" hoặc "Mất liên lạc từ 21:15". Nếu khách thừa nhận vẫn chơi sau giờ đó (ví dụ mạng hỏng mà máy vẫn chạy), dùng nút sửa số tiền thực thu để thu đúng.
 
 ### Máy trạm còn nợ
 
-Máy khách vãng lai đã bật lại mà phiên cũ chưa được đăng nhập lại, hoặc khách khác đã đăng nhập máy đó, thì phiên cũ vào danh sách **Máy trạm còn nợ** (ô Tình trạng tô màu còn nợ). Bấm dòng › **Thu tiền** để mở hộp Tính tiền (trả sau) hoặc hóa đơn trả trước; thời gian tính tới lần cuối quầy nghe được máy.
+Khách khác đã đăng nhập vào máy mà phiên khách vãng lai cũ chưa thu thì phiên cũ vào danh sách **Máy trạm còn nợ**. Máy tắt, kể cả do quầy bấm Tắt máy, hay máy đã bật lại chờ Đăng nhập lại thì phiên vẫn ở dòng máy, thu ngay trên dòng máy. Bấm dòng › **Thu tiền** để mở hộp Tính tiền (trả sau) hoặc hóa đơn trả trước; thời gian tính tới lần cuối quầy nghe được máy.
 
 > [!NOTE]
 > **Trả trước khi mất điện**
@@ -377,7 +379,7 @@ Máy khách vãng lai đã bật lại mà phiên cũ chưa được đăng nh�
 
 ### Âm báo khách rời máy còn nợ
 
-Khi khách tự tắt máy (hoặc máy tắt ngang) mà còn tiền giờ, dịch vụ hay phí chuyển đến chưa thu, quầy phát một âm riêng (trầm và dài hơn chuông gọi món) và hiện thông báo, ví dụ "MAY05 đã tắt máy: chưa thu tiền giờ, dịch vụ." Khi phiên kết thúc tại máy (hết giờ, khách đăng xuất) mà còn khoản chưa thu, câu là "… đã kết thúc phiên: …". Phiên kết thúc do chính quầy ra lệnh (Tính tiền, Tắt máy…) thì không báo.
+Khi khách tự tắt máy (hoặc máy tắt ngang) mà còn tiền giờ, dịch vụ hay phí chuyển đến chưa thu, quầy phát một âm riêng (trầm và dài hơn chuông gọi món) và hiện thông báo, ví dụ "MAY05 đã tắt máy: chưa thu tiền giờ, dịch vụ." Khi phiên kết thúc tại máy (hết giờ, khách đăng xuất) mà còn khoản chưa thu, câu là "… đã kết thúc phiên: …". Phiên kết thúc do chính quầy ra lệnh (Tính tiền, Tắt máy…) thì không báo. Còn món khách đã gọi mà quầy chưa nhận cũng được báo (kể cả khách Thẻ Combo); các món đó tự hủy theo phiên.
 
 ### Máy quầy tắt, mất điện
 
@@ -387,8 +389,8 @@ Máy trạm vẫn đếm giờ trong lúc máy quầy (dịch vụ máy chủ) t
 
 Máy đã bỏ hẳn (bán, đổi tên máy tính) vẫn nằm trên lưới ở trạng thái Mất kết nối. Để xóa:
 
-1. Bấm **Mở máy trạm** trên thanh lệnh. Hộp **Các máy chưa khởi động** liệt kê các máy đang không kết nối.
-2. Chọn máy cần xóa, bấm **Xóa** và xác nhận.
+1. Vào **Quản lý › Máy trạm › Danh sách máy** (chỉ Người Quản Lý xóa được). Ô chọn **Không bật từ 30 ngày** lọc nhanh các máy lâu không dùng; máy đã đổi tên có ghi chú **Cùng MAC với …** ở dòng tên cũ.
+2. Chọn máy cần xóa, bấm **Xóa** và xác nhận. Máy mất nhóm máy, ghi chú và chỗ trên sơ đồ; máy còn dùng mà bật lại thì hiện ở nhóm Mặc định và tính theo giá nhóm đó.
 
 Lịch sử phiên, nhật ký của máy vẫn được giữ theo tên máy. Máy đã xóa mà kết nối lại thì hiện như máy mới. Đổi tên máy tính của máy trạm cũng làm máy hiện như máy mới; xóa dòng tên cũ theo cách trên.
 
@@ -397,8 +399,9 @@ Lịch sử phiên, nhật ký của máy vẫn được giữ theo tên máy. M
 Sơ đồ phòng máy là cửa sổ thứ hai của quầy để chiếu lên tivi cho khách, lễ tân xem máy nào trống. Cửa sổ chỉ để xem: không có tên khách, tiền, menu phiên.
 
 - Mở: nút **Hiển thị** › **Mở sơ đồ phòng máy**. Kéo cửa sổ sang màn hình tivi, chuột phải › **Toàn màn hình** (<kbd>F11</kbd>).
-- Mỗi máy tô theo ba trạng thái, số đếm ở đầu cửa sổ: **Trống** (máy không có phiên, kể cả máy đã tắt: khách bật lên là dùng), **Đang dùng** (có phiên, kể cả chờ tính tiền, mất liên lạc), **Sắp trống** (trả trước, hội viên, Thẻ Combo còn 5 phút trở xuống, có nhãn "còn N phút").
-- Chuột phải trên cửa sổ: **Dạng xem** (2.5D, Phẳng), **Vừa khung**, **Xoay 90°**, **Xoay 180°**, **Tầng** và **Tự chuyển tầng** (khi có nhiều tầng), **Toàn màn hình**.
+- Mỗi máy tô theo ba trạng thái, số đếm ở đầu cửa sổ: **Trống** (máy không có phiên, kể cả máy đã tắt: khách bật lên là dùng), **Đang dùng** (có phiên, kể cả chờ tính tiền, mất liên lạc), **Sắp trống** (trả trước, hội viên, Thẻ Combo còn 5 phút trở xuống, có nhãn số phút còn lại, ví dụ 5′).
+- Cạnh tên mỗi khu là số máy trống của khu; hết máy trống thì hiện số máy sắp trống, không còn thì "hết chỗ". Có nhiều tầng thì tầng đang không xem cũng kèm câu này, bấm tên tầng để xem.
+- Chuột phải trên cửa sổ: **Xoay 90°**, **Xoay 180°**, **Tầng** và **Tự chuyển tầng** (khi có nhiều tầng), **Toàn màn hình**.
 - Khi quầy khóa, đang ở hộp đăng nhập hay mất kết nối với dịch vụ, cửa sổ hiện "Tạm dừng" và ngừng cập nhật.
 
 <p align="center"><img src="anh/h5-11.png" alt="Sơ đồ phòng máy trên tivi"><br><sub>Hình 5.11 Sơ đồ phòng máy trên tivi</sub></p>

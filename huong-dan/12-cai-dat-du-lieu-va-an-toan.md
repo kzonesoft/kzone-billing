@@ -4,7 +4,7 @@ Chương này nói về cách chỉnh màn hình quầy cho dễ nhìn, và quan
 
 Các mục nằm ở trang **Cài đặt**, nhóm **Quầy** và nhóm **Dữ liệu**. Mỗi khối chỉ hiện nút **Hoàn tác** và **Lưu** khi bạn đã sửa; rời mục khi còn khối chưa lưu, quầy hỏi "Có thay đổi chưa lưu. Bỏ các thay đổi này?". Khối nào bạn không có quyền thì vẫn hiện tiêu đề, phần thân ghi "Bạn không có quyền thực hiện chức năng này.".
 
-## 12.1 Hiển thị quầy: giao diện, cỡ chữ, màu
+## 12.1 Hiển thị quầy: giao diện, cỡ chữ, màu, âm báo
 
 ### Giao diện Sáng, Tối và cỡ chữ
 
@@ -16,6 +16,14 @@ Vào **Cài đặt › Quầy › Hiển thị quầy**, khối **Thay đổi gi
 Bấm **Lưu**, quầy đổi ngay. Cách nhanh hơn: ở chân cửa sổ quầy có hai nút đổi Sáng / Tối và chữ vừa / chữ lớn; bấm là lưu luôn. Mọi nhân viên đều đổi được.
 
 <p align="center"><img src="anh/h12-01.png" alt="Đổi nhanh giao diện và cỡ chữ ở chân cửa sổ"><br><sub>Hình 12.1 Đổi nhanh giao diện và cỡ chữ ở chân cửa sổ</sub></p>
+
+### Âm lượng âm báo
+
+Vào **Cài đặt › Quầy › Hiển thị quầy**, khối **Âm lượng âm báo**. Kéo thanh **Âm lượng** (0–100), bấm **Nghe thử** để nghe chuông ở mức đang chọn, vừa ý thì bấm **Lưu**. Mức này áp cho chuông gọi dịch vụ, chuông yêu cầu nạp tiền, chuông tin nhắn đến, âm báo khách rời máy còn nợ và âm báo máy không phản hồi.
+
+- **100** (mặc định) là mức to nhất của âm báo; muốn to hơn nữa thì tăng âm lượng Windows hay loa của máy quầy.
+- **0** là tắt tiếng: quầy vẫn hiện ô thông báo và tô màu máy, chỉ không kêu.
+- Mức lưu theo máy quầy, nhân viên nào trực cũng nghe cùng mức. Âm báo ở máy trạm không theo ô này.
 
 ### Điều chỉnh màu
 
@@ -91,7 +99,7 @@ Bản tự động mỗi giờ nằm cùng ổ đĩa với dữ liệu. Hãy đ�
 3. Tích **Áp dụng**, bấm **Lưu**.
 
 - Lịch chỉ chạy khi dịch vụ máy chủ đang chạy (máy chủ bật); không cần mở màn hình quầy. Lần nào bị lỡ (máy chủ tắt đúng giờ đó) thì không chạy bù.
-- Sao lưu theo lịch không hiện thông báo. Nếu lỗi (ổ đầy, USB bị rút), Nhật ký máy chủ ghi một dòng "Sao lưu thất bại…". Người Quản Lý nên xem Nhật ký máy chủ định kỳ (mục [11.3](11-tra-cuu-nhat-ky-va-bao-cao.md#113-nhật-ký-hệ-thống-website-chặn-máy-chủ)).
+- Sao lưu theo lịch không hiện thông báo. Nếu lỗi (ổ đầy, USB bị rút), Nhật ký máy chủ ghi một dòng "Sao lưu thất bại…". Người Quản Lý nên xem Nhật ký máy chủ định kỳ (mục [11.3](11-tra-cuu-nhat-ky-va-bao-cao.md#113-nhật-ký-hệ-thống-dòng-thời-gian-website-chặn-máy-chủ)).
 - Gợi ý cho phần lớn các quán: chọn Hằng ngày, vào giờ quán vắng nhất mà máy chủ vẫn bật.
 
 <p align="center"><img src="anh/h12-03.png" alt="Lịch lưu trữ dự phòng"><br><sub>Hình 12.3 Lịch lưu trữ dự phòng</sub></p>
@@ -192,8 +200,8 @@ Những điều chủ quán nên biết để tiền và dữ liệu luôn đún
 ### Mọi khoản tiền đều có dấu vết
 
 - Mỗi khoản thu, nạp, tặng, trả lại ghi một dòng vào nhật ký giao dịch kèm tên người trực lúc đó. Mỗi nhân viên phải có tài khoản riêng, không dùng chung, và bấm **KHÓA** khi rời quầy; người sau đăng nhập bằng tài khoản của mình.
-- Sửa số tiền thực thu, sửa giá, đổi cách làm tròn, sao lưu, khôi phục, làm gọn dữ liệu… được ghi vào **Nhật ký máy chủ** (chỉ Người Quản Lý xem; mục [11.3](11-tra-cuu-nhat-ky-va-bao-cao.md#113-nhật-ký-hệ-thống-website-chặn-máy-chủ)). Hãy xem nhật ký này định kỳ, nhất là các dòng sửa số tiền thực thu.
-- Tiền của hội viên không bị làm tròn; tiền của khách vãng lai được làm tròn theo cách bạn chọn (mục [4.6](04-thiet-lap-ban-dau-lam-mot-lan.md#46-giá-thấp-nhất-làm-tròn-trần-một-lần-nhập)). Số máy tính và số thực thu đều được lưu, nên đối chiếu được chênh lệch.
+- Sửa số tiền thực thu, sửa giá, đổi cách làm tròn, sao lưu, khôi phục, làm gọn dữ liệu… được ghi vào **Nhật ký máy chủ** (chỉ Người Quản Lý xem; mục [11.3](11-tra-cuu-nhat-ky-va-bao-cao.md#113-nhật-ký-hệ-thống-dòng-thời-gian-website-chặn-máy-chủ)). Hãy xem nhật ký này định kỳ, nhất là các dòng sửa số tiền thực thu.
+- Tiền của hội viên không bị làm tròn; tiền của khách vãng lai được làm tròn theo cách bạn chọn (mục [4.6](04-thiet-lap-ban-dau-lam-mot-lan.md#46-giá-thấp-nhất-làm-tròn-trần-một-lần-nhập-mệnh-giá-cộng-nhanh)). Số máy tính và số thực thu đều được lưu, nên đối chiếu được chênh lệch.
 
 ### Dữ liệu
 

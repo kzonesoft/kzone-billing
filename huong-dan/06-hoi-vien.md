@@ -26,8 +26,8 @@ Bấm tiêu đề một cột để sắp xếp cả danh sách theo cột đó.
 
 ### Tìm hội viên
 
-- Chọn trường ở ô **Tìm theo** (Tên đăng nhập, Họ, Tên, Số CCCD, Điện thoại), rồi gõ vào ô tìm kiếm (<kbd>Ctrl</kbd>+<kbd>F</kbd>). Danh sách lọc ngay khi gõ.
-- Gõ một phần là đủ, không phân biệt hoa thường. Tìm theo Họ, Tên không cần gõ dấu: gõ "nguyen" thấy "NGUYỄN".
+- Gõ tên đăng nhập, họ tên, số CCCD hay số điện thoại vào ô tìm (<kbd>Ctrl</kbd>+<kbd>F</kbd>). Danh sách lọc ngay khi gõ. Nhân viên không được xem số CCCD, điện thoại thì không tìm được theo hai số đó.
+- Gõ một phần là đủ, không phân biệt hoa thường. Họ tên không cần gõ dấu: gõ "nguyen" thấy "NGUYỄN".
 - **Tìm nâng cao**: lọc theo số tiền đã nạp (tối thiểu, tối đa, trong khoảng ngày) và số tiền còn lại. Kết quả thêm cột Số tiền đã nạp. Bấm **Bỏ lọc** để về cả danh sách.
 
 ### Menu chuột phải
@@ -101,7 +101,7 @@ Bấm chuột phải vào dòng hội viên › **Nạp tiền**, hoặc bấm n
 
 <p align="center"><img src="anh/h6-03.png" alt="Hộp Nạp tiền"><br><sub>Hình 6.3 Hộp Nạp tiền</sub></p>
 
-1. Nhập **Số tiền**, hoặc nhập **Thời gian** (ô kia tự quy đổi theo giá). Có thể bấm các nút mệnh giá **+5.000** … **+500.000** để cộng dồn; **Xóa** đưa ô về 0.
+1. Nhập **Số tiền**, hoặc nhập **Thời gian** (ô kia tự quy đổi theo giá). Có thể bấm các nút mệnh giá cộng nhanh (mặc định **+5.000** … **+500.000**, đổi được ở mục [4.6](04-thiet-lap-ban-dau-lam-mot-lan.md#46-giá-thấp-nhất-làm-tròn-trần-một-lần-nhập-mệnh-giá-cộng-nhanh)) để cộng dồn; **Xóa** đưa ô về 0.
 2. Chọn **Hình thức**: Tiền mặt hoặc Chuyển khoản. Chọn Chuyển khoản thì hộp hiện mã QR của tài khoản ngân hàng quán (nếu đã cài, mục [4.7](04-thiet-lap-ban-dau-lam-mot-lan.md#47-nhận-chuyển-khoản)) để khách quét.
 3. Bấm **Đồng ý**.
 
@@ -202,6 +202,8 @@ Bấm chuột phải vào dòng hội viên › **Trả nợ**.
 
 - Nếu chỉ có nợ mượn, phần mềm mở hộp **Trả tiền**. Nhập **Số tiền trả** (trả một phần hay đúng bằng nợ đều được, không trả quá nợ), chọn Hình thức, bấm Đồng ý. Số dư tài khoản không đổi vì khách trả bằng tiền mặt hay chuyển khoản.
 - Nếu có thêm nợ dịch vụ hoặc phí chuyển đến, phần mềm mở hộp **Trả nợ**, hiện Tổng nợ, Công nợ, Phí chuyển đến (nút Thanh toán), Nợ dịch vụ và Danh sách dịch vụ nợ. Mỗi loại nợ trả riêng: trả công nợ bằng ô Số tiền trả và nút Trả nợ; chọn món trong danh sách rồi bấm Thanh toán, Hủy bỏ hoặc Cấn trừ.
+
+Hội viên rời máy mà còn nợ dịch vụ hay phí chuyển đến thì lưới máy giữ tên họ ở máy họ ngồi sau cùng (mục [5.1](05-van-hanh-may-tram-hang-ngay.md#51-đọc-lưới-máy)), tới khi nợ được thu hay hủy hết ở bất kỳ chỗ nào: hộp Trả nợ, hộp Dịch vụ của máy (mục [7.4](07-ban-hang-dich-vu-va-kho.md#74-gọi-dịch-vụ-hộ-khách)) hay Xem tất cả công nợ, hoặc tới khi có khách khác dùng xong máy đó (lưới luôn hiện theo người dùng máy sau cùng).
 
 > [!NOTE]
 > **Cấn trừ**

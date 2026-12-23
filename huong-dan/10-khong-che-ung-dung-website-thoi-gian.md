@@ -29,6 +29,8 @@ Sau khi cài, danh sách khống chế có sẵn 4 dòng chặn virus thường 
 4. Nếu chỉ muốn cấm chương trình khi máy đang trống, chọn **Chỉ áp dụng đối với máy trạm AVAILABLE** (xem dưới).
 5. Bấm **Thêm**.
 
+Chương trình đang chạy trên một máy thì cấm nhanh được ở hộp Các ứng dụng trên máy, nút **Cấm ứng dụng này** (mục [9.4](09-dieu-khien-may-tram.md#94-ứng-dụng-đang-chạy-âm-lượng-ghi-chú)).
+
 **Sửa** đổi được tên, mô tả và ô "Chỉ áp dụng đối với máy trạm AVAILABLE"; kiểu khống chế không đổi được (muốn đổi thì xóa rồi thêm lại).
 
 > [!NOTE]
@@ -51,7 +53,7 @@ Sau khi cài, danh sách khống chế có sẵn 4 dòng chặn virus thường 
 
 ## 10.2 Khống chế website
 
-Mở **Quản lý › Khống chế › Khống chế Website**. Bảng có các cột Địa chỉ, Tên website, Thời gian cập nhật, Cấm (Có / Không), Mô tả. Hàng nút: **Thêm**, **Sửa**, **Xóa**, **Nhập từ tệp**; bên phải là **Làm mới**, ô **Tìm theo** (Địa chỉ hoặc Tên) và ô tìm. Sau khi cài, danh sách trống.
+Mở **Quản lý › Khống chế › Khống chế Website**. Bảng có các cột Địa chỉ, Tên website, Thời gian cập nhật, Cấm (Có / Không), Mô tả. Trên bảng, từ trái sang: ô tìm (gõ địa chỉ hoặc tên website), các nút **Thêm**, **Sửa**, **Xóa**, **Nhập từ tệp**; bên phải là **Làm mới**. Sau khi cài, danh sách trống.
 
 <p align="center"><img src="anh/h10-02.png" alt="Khống chế Website"><br><sub>Hình 10.2 Khống chế Website</sub></p>
 
@@ -73,6 +75,10 @@ Máy trạm chặn trang khi địa chỉ đang mở **chứa** địa chỉ đ�
 - **Sửa** (hộp "Sửa website"): đổi được địa chỉ, tên, mô tả và ô Cấm. Bỏ chọn **Cấm trang này** để tạm thôi chặn một trang mà không xóa nó khỏi danh sách.
 - **Xóa**: chọn được nhiều dòng (giữ <kbd>Ctrl</kbd> hoặc <kbd>Shift</kbd>) rồi xóa một lần.
 - Địa chỉ trùng bị báo "Địa chỉ website '…' đã tồn tại.". Danh sách tối đa 5.000 địa chỉ.
+
+### Thêm nhanh
+
+Thấy khách vào trang không phù hợp: chép địa chỉ trên trình duyệt, chuột phải vào bảng Khống chế Website (trên một dòng hay vùng trống) › **Thêm nhanh**, dán vào ô **Địa chỉ**. Quầy tự lấy tên miền và hiện dưới ô, ví dụ dán **https://www.webden.com/video/123?ref=abc** thì hiện "Sẽ cấm: webden.com". Bấm **Cấm**: trang được thêm vào danh sách với ô Cấm bật sẵn, áp ngay cho mọi máy. Tên miền con được giữ nguyên (**m.webden.com**); muốn cấm theo từ khóa hay chỉ một trang cụ thể thì dùng **Thêm**.
 
 ### Nhập nhiều website từ tệp
 
@@ -191,7 +197,7 @@ Mỗi lần máy đang có khách bị chặn một website hay một ứng dụ
 - Xem nhanh cho một máy: chuột phải máy › **Hiển thị máy trạm** › **Nhật ký website máy trạm** hoặc **Nhật ký chặn**.
 - **Xóa nhật ký** (xóa từ ngày chọn trở về trước) cần quyền Xóa nhật ký website.
 
-Chi tiết các nhật ký: mục [11.3](11-tra-cuu-nhat-ky-va-bao-cao.md#113-nhật-ký-hệ-thống-website-chặn-máy-chủ).
+Chi tiết các nhật ký: mục [11.3](11-tra-cuu-nhat-ky-va-bao-cao.md#113-nhật-ký-hệ-thống-dòng-thời-gian-website-chặn-máy-chủ).
 
 ---
 
